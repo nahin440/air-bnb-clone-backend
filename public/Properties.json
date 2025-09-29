@@ -1,0 +1,2915 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury Japanese-Themed Penthouse with KLCC View",
+    "location": "Tokyo, Japan",
+    "description": "Experience authentic Japanese luxury in the heart of Tokyo. This meticulously designed penthouse combines traditional Japanese aesthetics with modern comforts. Featuring tatami flooring, shoji screens, and a private zen garden, this space offers complete tranquility. Located just steps from Shinjuku Station, you'll have easy access to Tokyo's best attractions, dining, and shopping. Perfect for couples or solo travelers seeking an immersive cultural experience.",
+    "originalPrice": 245,
+    "discountedPrice": 189,
+    "nights": 2,
+    "guests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "area": 55,
+    "rating": 4.94,
+    "reviews": 167,
+    "host": {
+      "name": "Kenji Tanaka",
+      "isSuperhost": true,
+      "hostingYears": 5,
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["Japanese", "English"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "High-speed wifi – 450 Mbps",
+      "Fully equipped kitchen",
+      "Hot tub",
+      "Air conditioning",
+      "Heating",
+      "Washer",
+      "Dryer",
+      "Dedicated workspace",
+      "TV with Netflix",
+      "Private entrance",
+      "Free parking on premises",
+      "Elevator",
+      "Gym building",
+      "Pool building",
+      "Security cameras on property",
+      "Carbon monoxide alarm",
+      "Smoke alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Essentials (towels, bed sheets, soap, toilet paper)",
+      "Hangers",
+      "Hair dryer",
+      "Iron",
+      "Private patio or balcony",
+      "Garden view"
+    ],
+    "highlights": [
+      "Rare find",
+      "Top 1% of homes",
+      "Guest favorite",
+      "Amazing views",
+      "Popular for families",
+      "Self check-in",
+      "Free cancellation for 48 hours"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1564078516393-cf04bd966897?w=1200",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200",
+      "https://images.unsplash.com/photo-1555854871-d6dfc30f1edf?w=1200",
+      "https://images.unsplash.com/photo-1549451371-64aa98a6f660?w=1200",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Sarah & Mark",
+        "userAvatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Absolutely stunning! The attention to detail in this space is incredible. Waking up to the view of Tokyo skyline from our futon was unforgettable. Kenji was an exceptional host who provided great local recommendations."
+      },
+      {
+        "user": "Takashi Nakamura",
+        "userAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "As a Japanese person, I can say this is one of the most authentic traditional experiences you can have while maintaining modern comfort. The tea ceremony set was a beautiful touch."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 10:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 2,
+      "cancellationPolicy": "Flexible",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "No shoes inside the tatami area",
+        "Please respect the quiet hours from 10 PM to 7 AM",
+        "Recycling must be sorted according to local guidelines"
+      ]
+    },
+    "coordinates": {
+      "lat": 35.6895,
+      "lng": 139.6917
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Penthouse",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Smart lock",
+      "minimumNights": 2,
+      "maximumNights": 30
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Security cameras on property"
+    ],
+    "accessibilityFeatures": [
+      "Step-free access",
+      "Wide entrance",
+      "Elevator"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Modern Minimalist Apartment in Shibuya",
+    "location": "Tokyo, Japan",
+    "description": "Discover urban sophistication in this beautifully designed minimalist apartment located in the heart of Shibuya. Featuring clean lines, natural materials, and smart home technology, this space offers the perfect retreat after exploring Tokyo's vibrant streets. Just 5 minutes from Shibuya Crossing, you'll be at the center of Tokyo's fashion, entertainment, and culinary scenes.",
+    "originalPrice": 185,
+    "discountedPrice": 145,
+    "nights": 2,
+    "guests": 3,
+    "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": 1,
+    "area": 45,
+    "rating": 4.89,
+    "reviews": 203,
+    "host": {
+      "name": "Yuki Sato",
+      "isSuperhost": true,
+      "hostingYears": 3,
+      "responseRate": 99,
+      "responseTime": "within 30 minutes",
+      "languages": ["Japanese", "English", "Chinese"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Ultra-fast wifi – 600 Mbps",
+      "Smart TV",
+      "Netflix, Amazon Prime",
+      "Air conditioning",
+      "Heating",
+      "Washer",
+      "Dryer",
+      "Full kitchen",
+      "Coffee maker",
+      "Microwave",
+      "Dishwasher",
+      "Cooking basics",
+      "Refrigerator",
+      "Oven",
+      "Stove",
+      "Dedicated workspace",
+      "Balcony",
+      "City view",
+      "Elevator",
+      "Building gym",
+      "Security system"
+    ],
+    "highlights": [
+      "Great location",
+      "Recently renovated",
+      "Fast wifi",
+      "Self check-in",
+      "Business travel ready",
+      "Family-friendly",
+      "Popular for long stays"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200",
+      "https://images.unsplash.com/photo-1493804714600-6edb1cd93080?w=1200",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Jessica Miller",
+        "userAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "Perfect location for exploring Tokyo! The apartment was spotless and had everything we needed. The high-speed wifi was great for working remotely."
+      },
+      {
+        "user": "David Chen",
+        "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Great value for Shibuya location. The minimalist design made the space feel larger than it is. Would definitely stay again."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 12:00 AM",
+      "checkOut": "10:00 AM",
+      "maxGuests": 3,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "No parties or events",
+        "Quiet hours from 11 PM to 7 AM",
+        "Please remove shoes at entrance"
+      ]
+    },
+    "coordinates": {
+      "lat": 35.6580,
+      "lng": 139.7016
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Studio",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Keypad",
+      "minimumNights": 2,
+      "maximumNights": 90
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Step-free access",
+      "Elevator"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Traditional Ryokan-Style House in Asakusa",
+    "location": "Tokyo, Japan",
+    "description": "Step back in time with this authentic ryokan experience in historic Asakusa. This traditional Japanese house features tatami mat rooms, futon bedding, and a beautiful Japanese garden. Located just minutes from Senso-ji Temple and Nakamise Shopping Street, you'll be immersed in Tokyo's cultural heart while enjoying modern amenities like high-speed wifi and updated bathroom facilities.",
+    "originalPrice": 320,
+    "discountedPrice": 265,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 2,
+    "beds": 4,
+    "bathrooms": 1,
+    "area": 75,
+    "rating": 4.97,
+    "reviews": 89,
+    "host": {
+      "name": "Traditional Hosts Japan",
+      "isSuperhost": true,
+      "hostingYears": 7,
+      "responseRate": 100,
+      "responseTime": "within 15 minutes",
+      "languages": ["Japanese", "English"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Traditional tatami rooms",
+      "Japanese garden",
+      "Futon bedding",
+      "Yukata provided",
+      "Tea ceremony set",
+      "Kotatsu table",
+      "High-speed wifi",
+      "Air conditioning",
+      "Heating",
+      "Kitchenette",
+      "Refrigerator",
+      "Microwave",
+      "Electric kettle",
+      "Traditional bath",
+      "Hair dryer",
+      "Free street parking",
+      "Private garden",
+      "Patio"
+    ],
+    "highlights": [
+      "Unique stay",
+      "Authentic cultural experience",
+      "Historic neighborhood",
+      "Family-friendly",
+      "Traditional architecture",
+      "Popular for special occasions"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200",
+      "https://images.unsplash.com/photo-1493804714600-6edb1cd93080?w=1200",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200",
+      "https://images.unsplash.com/photo-1549451371-64aa98a6f660?w=1200",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "The Johnson Family",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Our children loved sleeping on futons and experiencing traditional Japanese lifestyle. The garden was magical, and the location couldn't be better for exploring Asakusa."
+      },
+      {
+        "user": "Maria Rodriguez",
+        "userAvatar": "https://images.unsplash.com/photo-1551836026-d5c88ac5c4fa?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "Absolutely breathtaking! This ryokan exceeded all expectations. Waking up to the sound of the garden fountain and enjoying tea in our yukatas was pure bliss."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 8:00 PM",
+      "checkOut": "10:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "No shoes on tatami mats",
+        "Please fold and store futons during the day",
+        "Traditional bath instructions must be followed",
+        "Quiet hours from 9 PM to 8 AM"
+      ]
+    },
+    "coordinates": {
+      "lat": 35.7148,
+      "lng": 139.7967
+    },
+    "propertyType": "Entire house",
+    "spaceType": "Traditional house",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 2,
+      "maximumNights": 14
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Not suitable for wheelchair users",
+      "Steps to enter",
+      "Traditional Japanese bathroom with step"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Luxury High-Rise with Tokyo Tower View",
+    "location": "Tokyo, Japan",
+    "description": "Indulge in luxury living with breathtaking views of Tokyo Tower from this sophisticated high-rise apartment. Located in the prestigious Minato ward, this property offers premium amenities including a concierge, gym, and swimming pool. The interior features designer furniture, marble finishes, and floor-to-ceiling windows showcasing panoramic city views. Perfect for discerning travelers seeking the ultimate Tokyo experience.",
+    "originalPrice": 450,
+    "discountedPrice": 380,
+    "nights": 2,
+    "guests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "area": 65,
+    "rating": 4.99,
+    "reviews": 56,
+    "host": {
+      "name": "Luxury Stays Tokyo",
+      "isSuperhost": true,
+      "hostingYears": 4,
+      "responseRate": 95,
+      "responseTime": "within an hour",
+      "languages": ["Japanese", "English", "Chinese", "Korean"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Tokyo Tower view",
+      "Floor-to-ceiling windows",
+      "High-speed wifi – 1 Gbps",
+      "Smart home system",
+      "Sonos sound system",
+      "4K Smart TV",
+      "Netflix, Disney+",
+      "Air conditioning",
+      "Heating",
+      "Washer/Dryer combo",
+      "Gourmet kitchen",
+      "Wine cooler",
+      "Nespresso machine",
+      "Marble bathroom",
+      "Rain shower",
+      "Deep soaking tub",
+      "Luxury toiletries",
+      "Concierge service",
+      "Building gym",
+      "Swimming pool",
+      "Sauna",
+      "24/7 security",
+      "Underground parking",
+      "Elevator",
+      "Balcony"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Spectacular views",
+      "Premium amenities",
+      "Business travel ready",
+      "Popular for special occasions",
+      "Top 1% of homes",
+      "New listing"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555854871-d6dfc30f1edf?w=1200",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200",
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Robert & Emily",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "1 week ago",
+        "comment": "Absolutely spectacular! Waking up to Tokyo Tower views was worth every penny. The amenities were five-star quality and the location was perfect for both business and leisure."
+      },
+      {
+        "user": "James Wilson",
+        "userAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "The best Airbnb experience I've ever had. The attention to detail, from the luxury toiletries to the smart home system, was exceptional. Will definitely return."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 11:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 2,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": false,
+      "infantsAllowed": false,
+      "additionalRules": [
+        "No visitors beyond registered guests",
+        "Building amenities subject to operating hours",
+        "Concierge available 24/7 for assistance",
+        "Valet parking available at additional cost"
+      ]
+    },
+    "coordinates": {
+      "lat": 35.6586,
+      "lng": 139.7454
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Luxury condo",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Smart lock",
+      "minimumNights": 2,
+      "maximumNights": 30
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Security cameras in common areas",
+      "24/7 security personnel"
+    ],
+    "accessibilityFeatures": [
+      "Wheelchair accessible",
+      "Step-free access",
+      "Elevator",
+      "Wide entrance"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Cozy Traditional Machiya in Kyoto",
+    "location": "Kyoto, Japan",
+    "description": "Experience authentic Kyoto living in this beautifully preserved machiya (traditional townhouse) located in the historic Gion district. This 100-year-old property has been lovingly restored to maintain its original character while adding modern comforts. Featuring a small courtyard garden, traditional bath, and proximity to geisha districts, this is the perfect base for exploring Kyoto's cultural treasures.",
+    "originalPrice": 280,
+    "discountedPrice": 235,
+    "nights": 2,
+    "guests": 3,
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 1,
+    "area": 70,
+    "rating": 4.93,
+    "reviews": 134,
+    "host": {
+      "name": "Kyoto Heritage Homes",
+      "isSuperhost": true,
+      "hostingYears": 8,
+      "responseRate": 97,
+      "responseTime": "within 2 hours",
+      "languages": ["Japanese", "English"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Traditional machiya architecture",
+      "Courtyard garden",
+      "Tatami rooms",
+      "Futon bedding",
+      "Traditional bath",
+      "Kitchen facilities",
+      "High-speed wifi",
+      "Air conditioning",
+      "Heating",
+      "Washer",
+      "Yukata provided",
+      "Tea set",
+      "Hair dryer",
+      "Essentials",
+      "Bicycle rental available",
+      "Traditional artwork"
+    ],
+    "highlights": [
+      "Historic home",
+      "Unique stay",
+      "Cultural immersion",
+      "Walking distance to temples",
+      "Traditional neighborhood",
+      "Popular for photographers"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1549451371-64aa98a6f660?w=1200",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200",
+      "https://images.unsplash.com/photo-1564078516393-cf04bd966897?w=1200",
+      "https://images.unsplash.com/photo-1493804714600-6edb1cd93080?w=1200",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Sophie Martin",
+        "userAvatar": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Staying in this machiya was the highlight of our Japan trip. The traditional architecture and garden were breathtaking. We loved hearing the sounds of the neighborhood and walking to nearby temples."
+      },
+      {
+        "user": "Thomas Kim",
+        "userAvatar": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Authentic Kyoto experience! The location in Gion was perfect for evening walks where we occasionally spotted geisha. The traditional bath was a unique experience."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 9:00 PM",
+      "checkOut": "10:00 AM",
+      "maxGuests": 3,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Traditional bath usage instructions must be followed",
+        "No shoes inside",
+        "Please be mindful of noise in this residential neighborhood",
+        "Garden maintenance instructions provided"
+      ]
+    },
+    "coordinates": {
+      "lat": 35.0035,
+      "lng": 135.7690
+    },
+    "propertyType": "Entire house",
+    "spaceType": "Traditional house",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 2,
+      "maximumNights": 21
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Not suitable for wheelchair users",
+      "Steps throughout",
+      "Traditional narrow entrance"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Modern Apartment in Shinjuku with Skyline Views",
+    "location": "Tokyo, Japan",
+    "description": "Contemporary comfort meets urban convenience in this stylish Shinjuku apartment. Located in one of Tokyo's most vibrant districts, this space offers easy access to shopping, dining, and entertainment. The apartment features modern Japanese design elements, efficient use of space, and a balcony with city views. Perfect for travelers who want to be in the center of the action.",
+    "originalPrice": 165,
+    "discountedPrice": 129,
+    "nights": 2,
+    "guests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "area": 40,
+    "rating": 4.87,
+    "reviews": 278,
+    "host": {
+      "name": "Tokyo Urban Stays",
+      "isSuperhost": true,
+      "hostingYears": 4,
+      "responseRate": 99,
+      "responseTime": "within 30 minutes",
+      "languages": ["Japanese", "English", "Korean"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "City view balcony",
+      "High-speed wifi – 300 Mbps",
+      "Smart TV",
+      "Streaming services",
+      "Air conditioning",
+      "Heating",
+      "Washer",
+      "Kitchenette",
+      "Microwave",
+      "Refrigerator",
+      "Induction cooktop",
+      "Coffee maker",
+      "Dedicated workspace",
+      "Elevator",
+      "Security system",
+      "Pocket wifi",
+      "Luggage storage available"
+    ],
+    "highlights": [
+      "Great value",
+      "Central location",
+      "Easy self check-in",
+      "Business travel ready",
+      "Popular for solo travelers",
+      "Fast wifi",
+      "Recently updated"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200",
+      "https://images.unsplash.com/photo-1493804714600-6edb1cd93080?w=1200",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Lisa Park",
+        "userAvatar": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=150",
+        "rating": 5,
+        "date": "1 week ago",
+        "comment": "Perfect location for exploring Shinjuku! The apartment had everything I needed for my two-week stay. The pocket wifi was incredibly useful for navigating the city."
+      },
+      {
+        "user": "Michael Brown",
+        "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+        "rating": 4,
+        "date": "3 weeks ago",
+        "comment": "Great value for the location. The apartment was clean and modern. The balcony was a nice touch for evening city views."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 12:00 AM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 2,
+      "cancellationPolicy": "Flexible",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "No parties or events",
+        "Quiet hours from 11 PM to 7 AM",
+        "Please separate trash according to building rules"
+      ]
+    },
+    "coordinates": {
+      "lat": 35.6938,
+      "lng": 139.7034
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Studio",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Keypad",
+      "minimumNights": 2,
+      "maximumNights": 60
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Step-free access",
+      "Elevator"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Luxury Apartment in Champs-Élysées Area",
+    "location": "Paris, France",
+    "description": "Experience Parisian elegance in this stunning Haussmann-style apartment located just steps from the Champs-Élysées. This beautifully appointed space features high ceilings, original moldings, and a private balcony with views of Parisian rooftops. The interior blends classic French architecture with modern luxury amenities, creating the perfect Parisian retreat.",
+    "originalPrice": 420,
+    "discountedPrice": 355,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "area": 85,
+    "rating": 4.96,
+    "reviews": 78,
+    "host": {
+      "name": "Paris Luxury Living",
+      "isSuperhost": true,
+      "hostingYears": 6,
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["French", "English", "Spanish"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Haussmann architecture",
+      "Private balcony",
+      "Eiffel Tower view",
+      "High-speed wifi",
+      "Smart TV",
+      "Sonos sound system",
+      "Air conditioning",
+      "Heating",
+      "Washer/Dryer",
+      "Gourmet kitchen",
+      "Nespresso machine",
+      "Wine cooler",
+      "Marble bathroom",
+      "Rain shower",
+      "Luxury toiletries",
+      "Elevator",
+      "Concierge service",
+      "Security system",
+      "Original artwork",
+      "French windows"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Prime location",
+      "Historic building",
+      "Popular for families",
+      "Business travel ready",
+      "Top 5% of homes",
+      "Amazing views"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200",
+      "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=1200",
+      "https://images.unsplash.com/photo-1567599672397-17d11101d9e5?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "The Dubois Family",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Magnificent apartment in the perfect location. The blend of historic charm and modern luxury was exceptional. Our children loved the balcony views."
+      },
+      {
+        "user": "Isabella Rossi",
+        "userAvatar": "https://images.unsplash.com/photo-1551836026-d5c88ac5c4fa?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "This apartment exceeded all expectations. Waking up to Parisian rooftops and enjoying coffee on the balcony was magical. The location couldn't be better."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 10:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Respect building quiet hours from 10 PM to 8 AM",
+        "No loud music",
+        "Concierge available for assistance",
+        "Elevator usage instructions provided"
+      ]
+    },
+    "coordinates": {
+      "lat": 48.8738,
+      "lng": 2.2950
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Luxury apartment",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Smart lock",
+      "minimumNights": 3,
+      "maximumNights": 30
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Security cameras in building"
+    ],
+    "accessibilityFeatures": [
+      "Elevator",
+      "Step-free access to building"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Charming Montmartre Artist's Studio",
+    "location": "Paris, France",
+    "description": "Live like a Parisian artist in this charming studio nestled in the heart of Montmartre. This historic artist's atelier features large north-facing windows, exposed beams, and a cozy sleeping loft. Located just steps from Sacré-Cœur and Place du Tertre, you'll be immersed in Paris's most artistic neighborhood with its cobblestone streets and breathtaking city views.",
+    "originalPrice": 195,
+    "discountedPrice": 165,
+    "nights": 2,
+    "guests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "area": 35,
+    "rating": 4.91,
+    "reviews": 145,
+    "host": {
+      "name": "Artistic Paris",
+      "isSuperhost": true,
+      "hostingYears": 5,
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["French", "English", "Italian"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Artist's atelier",
+      "Exposed beams",
+      "Large windows",
+      "Sleeping loft",
+      "Skylight",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Heating",
+      "Kitchenette",
+      "Nespresso machine",
+      "French press",
+      "Art supplies available",
+      "Record player",
+      "Vinyl collection",
+      "City views",
+      "Original artwork",
+      "Writing desk"
+    ],
+    "highlights": [
+      "Unique stay",
+      "Historic building",
+      "Artistic neighborhood",
+      "Romantic getaway",
+      "Popular for creatives",
+      "Walking distance to landmarks",
+      "Charming details"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1567599672397-17d11101d9e5?w=1200",
+      "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=1200",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Emma & Carlos",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "The most romantic and charming studio in Paris! Waking up in the loft bed with skylight views was magical. The artistic touches made our stay unforgettable."
+      },
+      {
+        "user": "David Miller",
+        "userAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Authentic Montmartre experience! The studio had so much character and the location was perfect for exploring this beautiful neighborhood. The record player was a nice touch."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 9:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 2,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": false,
+      "infantsAllowed": false,
+      "additionalRules": [
+        "Loft bed requires climbing ladder - may not be suitable for all guests",
+        "Respect the artistic materials",
+        "Quiet building - no loud music after 10 PM",
+        "Please handle vintage items with care"
+      ]
+    },
+    "coordinates": {
+      "lat": 48.8867,
+      "lng": 2.3431
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Studio",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 2,
+      "maximumNights": 21
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Not suitable for wheelchair users",
+      "Multiple flights of stairs",
+      "Loft bed requires ladder access"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Modern Loft in Le Marais with Private Terrace",
+    "location": "Paris, France",
+    "description": "Discover contemporary Parisian living in this beautifully designed loft located in the trendy Le Marais district. This spacious open-plan apartment features industrial-chic design elements, a fully equipped kitchen, and a private terrace perfect for morning coffee or evening wine. Situated in the heart of Paris's most fashionable neighborhood, you'll be surrounded by art galleries, boutiques, and the city's best dining.",
+    "originalPrice": 285,
+    "discountedPrice": 240,
+    "nights": 2,
+    "guests": 3,
+    "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": 1,
+    "area": 60,
+    "rating": 4.88,
+    "reviews": 92,
+    "host": {
+      "name": "Modern Paris Homes",
+      "isSuperhost": true,
+      "hostingYears": 3,
+      "responseRate": 99,
+      "responseTime": "within 30 minutes",
+      "languages": ["French", "English", "German"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Private terrace",
+      "Industrial design",
+      "Open plan living",
+      "High-speed wifi",
+      "Smart TV",
+      "Apple TV",
+      "Air conditioning",
+      "Heating",
+      "Washer/Dryer",
+      "Full kitchen",
+      "Dishwasher",
+      "Nespresso machine",
+      "Wine fridge",
+      "Record player",
+      "Art collection",
+      "Designer furniture",
+      "Skylight",
+      "City views",
+      "Bicycle storage"
+    ],
+    "highlights": [
+      "Designer home",
+      "Private outdoor space",
+      "Trendy neighborhood",
+      "Recently renovated",
+      "Popular for long stays",
+      "Business travel ready",
+      "Family-friendly"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200",
+      "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=1200",
+      "https://images.unsplash.com/photo-1567599672397-17d11101d9e5?w=1200",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Sophie & Pierre",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "The perfect Parisian loft! The design was impeccable and the private terrace was our favorite spot. Le Marais location couldn't be better for exploring Paris."
+      },
+      {
+        "user": "Alex Johnson",
+        "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Great space with amazing design details. The terrace was perfect for morning coffee. The location in Le Marais was ideal for food and shopping."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 11:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 3,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Terrace usage until 10 PM only",
+        "Respect building neighbors",
+        "Separate recycling according to Paris guidelines",
+        "No loud music after 10 PM"
+      ]
+    },
+    "coordinates": {
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Loft",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Smart lock",
+      "minimumNights": 2,
+      "maximumNights": 45
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Elevator in building",
+      "Step-free access"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Luxury Villa with Private Pool in Saint-Tropez",
+    "location": "French Riviera, France",
+    "description": "Experience the ultimate French Riviera luxury in this stunning villa overlooking the Mediterranean. This property features panoramic sea views, infinity pool, and sophisticated Provençal design. Located just minutes from Saint-Tropez, this villa offers complete privacy and luxury with high-end amenities, professional kitchen, and multiple outdoor living spaces perfect for entertaining or relaxation.",
+    "originalPrice": 1200,
+    "discountedPrice": 950,
+    "nights": 2,
+    "guests": 8,
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 4,
+    "area": 300,
+    "rating": 4.98,
+    "reviews": 34,
+    "host": {
+      "name": "Riviera Luxury Villas",
+      "isSuperhost": true,
+      "hostingYears": 7,
+      "responseRate": 95,
+      "responseTime": "within 2 hours",
+      "languages": ["French", "English", "Russian", "Arabic"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Infinity pool",
+      "Panoramic sea views",
+      "Private garden",
+      "Outdoor kitchen",
+      "BBQ area",
+      "Multiple terraces",
+      "Sun loungers",
+      "Outdoor dining",
+      "High-speed wifi",
+      "Smart home system",
+      "Home theater",
+      "Wine cellar",
+      "Professional kitchen",
+      "Chef's kitchen",
+      "Dishwasher",
+      "Coffee station",
+      "Air conditioning throughout",
+      "Heating",
+      "Washer/Dryer",
+      "Luxury linens",
+      "Daily housekeeping",
+      "Concierge service",
+      "Private parking",
+      "Security system",
+      "Gated property"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Private pool",
+      "Spectacular views",
+      "Popular for families",
+      "Perfect for groups",
+      "Top 1% of homes",
+      "Exclusive location"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200",
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200",
+      "https://images.unsplash.com/photo-1575517111836-c4b1b57d1c40?w=1200",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "The Schmidt Family",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "Absolute paradise! The villa exceeded all expectations. The views were breathtaking and the infinity pool was perfect for our family. The concierge service arranged everything from boat rentals to restaurant reservations."
+      },
+      {
+        "user": "Olivia & James",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "The most spectacular villa we've ever stayed in. Every detail was perfect, from the luxury linens to the professional kitchen. Waking up to Mediterranean views was unforgettable."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 8:00 PM",
+      "checkOut": "10:00 AM",
+      "maxGuests": 8,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": true,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Events require prior approval and additional fee",
+        "Pool safety rules must be followed",
+        "Staff on call 24/7 for emergencies",
+        "Additional housekeeping available upon request"
+      ]
+    },
+    "coordinates": {
+      "lat": 43.2697,
+      "lng": 6.6394
+    },
+    "propertyType": "Entire villa",
+    "spaceType": "Luxury villa",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 5,
+      "maximumNights": 90
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Security cameras on property",
+      "Gated property",
+      "24/7 security contact"
+    ],
+    "accessibilityFeatures": [
+      "Single-level home",
+      "Step-free access",
+      "Wide doorways",
+      "Ground floor bedroom"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Charming Cottage in Provençal Countryside",
+    "location": "Provence, France",
+    "description": "Escape to the heart of Provence in this beautifully restored stone cottage surrounded by lavender fields and vineyards. This authentic mas Provençal features traditional architecture, a private garden with olive trees, and a swimming pool. Experience the slow pace of French country life while being within easy reach of charming villages, markets, and the Luberon Natural Park.",
+    "originalPrice": 380,
+    "discountedPrice": 320,
+    "nights": 2,
+    "guests": 6,
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "area": 150,
+    "rating": 4.95,
+    "reviews": 67,
+    "host": {
+      "name": "Provence Authentique",
+      "isSuperhost": true,
+      "hostingYears": 10,
+      "responseRate": 98,
+      "responseTime": "within 4 hours",
+      "languages": ["French", "English", "Dutch"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Stone cottage",
+      "Private pool",
+      "Garden with olive trees",
+      "Outdoor dining",
+      "BBQ",
+      "Lavender fields view",
+      "Traditional fireplace",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Heating",
+      "Fully equipped kitchen",
+      "Dishwasher",
+      "Coffee maker",
+      "Washing machine",
+      "Dryer",
+      "Linen provided",
+      "Bicycle storage",
+      "Private parking",
+      "Garden furniture"
+    ],
+    "highlights": [
+      "Countryside retreat",
+      "Traditional architecture",
+      "Private pool",
+      "Family-friendly",
+      "Popular for long stays",
+      "Authentic experience",
+      "Natural surroundings"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200",
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200",
+      "https://images.unsplash.com/photo-1575517111836-c4b1b57d1c40?w=1200",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "The Van Der Berg Family",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Pure Provençal magic! The cottage was even more beautiful than the photos. Waking up to the scent of lavender and enjoying breakfast under the olive trees was unforgettable."
+      },
+      {
+        "user": "Charlotte & Ben",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "The perfect countryside escape. The cottage had everything we needed and the pool was refreshing after exploring nearby villages. Our host provided excellent recommendations for local markets."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 8:00 PM",
+      "checkOut": "10:00 AM",
+      "maxGuests": 6,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": true,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Pets allowed with prior approval and additional fee",
+        "Pool safety rules must be followed",
+        "Respect the quiet countryside environment",
+        "Recycling must be sorted"
+      ]
+    },
+    "coordinates": {
+      "lat": 43.9029,
+      "lng": 5.2065
+    },
+    "propertyType": "Entire house",
+    "spaceType": "Cottage",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 3,
+      "maximumNights": 60
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Pool safety equipment"
+    ],
+    "accessibilityFeatures": [
+      "Single-level home",
+      "Step-free access",
+      "Wide doorways"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Modern Apartment in Lyon with River View",
+    "location": "Lyon, France",
+    "description": "Discover Lyon from this contemporary apartment overlooking the Saône River. Located in the heart of Presqu'île, this stylish space offers easy access to Lyon's renowned culinary scene, historic sites, and shopping districts. The apartment features modern design, efficient layout, and a balcony with beautiful river views, perfect for enjoying the city's vibrant atmosphere.",
+    "originalPrice": 180,
+    "discountedPrice": 150,
+    "nights": 2,
+    "guests": 3,
+    "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": 1,
+    "area": 50,
+    "rating": 4.86,
+    "reviews": 112,
+    "host": {
+      "name": "Lyon City Stays",
+      "isSuperhost": true,
+      "hostingYears": 4,
+      "responseRate": 99,
+      "responseTime": "within 30 minutes",
+      "languages": ["French", "English", "Spanish"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "River view balcony",
+      "Modern design",
+      "High-speed wifi",
+      "Smart TV",
+      "Streaming services",
+      "Air conditioning",
+      "Heating",
+      "Washer/Dryer combo",
+      "Full kitchen",
+      "Dishwasher",
+      "Nespresso machine",
+      "Microwave",
+      "Refrigerator",
+      "Oven",
+      "Stove",
+      "Dedicated workspace",
+      "Elevator",
+      "Security system",
+      "Bicycle storage"
+    ],
+    "highlights": [
+      "Great location",
+      "River views",
+      "City center",
+      "Business travel ready",
+      "Family-friendly",
+      "Recently renovated",
+      "Easy self check-in"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200",
+      "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=1200",
+      "https://images.unsplash.com/photo-1567599672397-17d11101d9e5?w=1200",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Marie & Jean",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "Perfect location for exploring Lyon! The apartment was modern and comfortable with everything we needed. The river view from the balcony was lovely."
+      },
+      {
+        "user": "Thomas Schmidt",
+        "userAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Great value for central Lyon. The apartment was clean and well-equipped. The host provided excellent recommendations for local bouchons."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 11:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 3,
+      "cancellationPolicy": "Flexible",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "No parties or events",
+        "Quiet hours from 10 PM to 8 AM",
+        "Please separate recycling",
+        "Balcony usage guidelines provided"
+      ]
+    },
+    "coordinates": {
+      "lat": 45.7640,
+      "lng": 4.8357
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Apartment",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Keypad",
+      "minimumNights": 2,
+      "maximumNights": 45
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Elevator",
+      "Step-free access"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Luxury Beachfront Villa in Bali",
+    "location": "Bali, Indonesia",
+    "description": "Experience ultimate tropical luxury in this stunning beachfront villa in Seminyak. This property features direct beach access, infinity pool, and traditional Balinese architecture blended with modern luxury. With 4 bedrooms, multiple living areas, and a dedicated staff including chef and housekeeping, this villa offers the perfect Bali retreat for families or groups seeking privacy and five-star service.",
+    "originalPrice": 850,
+    "discountedPrice": 720,
+    "nights": 2,
+    "guests": 8,
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 4,
+    "area": 400,
+    "rating": 4.99,
+    "reviews": 42,
+    "host": {
+      "name": "Bali Luxury Retreats",
+      "isSuperhost": true,
+      "hostingYears": 8,
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["Indonesian", "English", "Japanese", "Chinese"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Beachfront location",
+      "Infinity pool",
+      "Direct beach access",
+      "Traditional Balinese architecture",
+      "Open-air living",
+      "Outdoor shower",
+      "Tropical garden",
+      "High-speed wifi",
+      "Smart TVs",
+      "Air conditioning",
+      "Ceiling fans",
+      "Full kitchen",
+      "Chef's kitchen",
+      "Dishwasher",
+      "Coffee maker",
+      "Wine cooler",
+      "Daily housekeeping",
+      "Private chef available",
+      "Massage services",
+      "Concierge service",
+      "Security",
+      "Private parking",
+      "Gated property",
+      "Beach equipment",
+      "Yoga deck"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Beachfront",
+      "Private pool",
+      "Staff included",
+      "Popular for groups",
+      "Top 1% of homes",
+      "Cultural experience"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200",
+      "https://images.unsplash.com/photo-1575517111836-c4b1b57d1c40?w=1200",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "The Williams Family",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Absolute paradise! Waking up to ocean views and the sound of waves was magical. The staff were incredible and the private chef prepared the most amazing Balinese meals."
+      },
+      {
+        "user": "Sarah & Michael",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "The most spectacular villa we've ever experienced. Every detail was perfect, from the traditional architecture to the luxurious amenities. The infinity pool overlooking the beach was unforgettable."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "2:00 PM - 10:00 PM",
+      "checkOut": "12:00 PM",
+      "maxGuests": 8,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": true,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Events require prior approval and additional fee",
+        "Respect the staff and their working hours",
+        "Beach access safety guidelines",
+        "Additional services available upon request"
+      ]
+    },
+    "coordinates": {
+      "lat": -8.6833,
+      "lng": 115.1667
+    },
+    "propertyType": "Entire villa",
+    "spaceType": "Luxury villa",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 3,
+      "maximumNights": 90
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Security cameras on property",
+      "Gated property",
+      "24/7 security staff"
+    ],
+    "accessibilityFeatures": [
+      "Single-level home",
+      "Step-free access",
+      "Wide doorways"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Traditional Ubud Villa with Rice Field Views",
+    "location": "Bali, Indonesia",
+    "description": "Immerse yourself in Balinese culture in this beautiful traditional villa surrounded by lush rice fields in Ubud. This property features authentic Balinese architecture, private pool, and breathtaking views of the tropical landscape. Located just minutes from Ubud's center, this villa offers the perfect balance of cultural immersion and modern comfort, with daily breakfast included and optional spa services.",
+    "originalPrice": 320,
+    "discountedPrice": 275,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "area": 180,
+    "rating": 4.94,
+    "reviews": 89,
+    "host": {
+      "name": "Ubud Cultural Stays",
+      "isSuperhost": true,
+      "hostingYears": 6,
+      "responseRate": 97,
+      "responseTime": "within 4 hours",
+      "languages": ["Indonesian", "English"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Rice field views",
+      "Private pool",
+      "Traditional architecture",
+      "Open-air bathroom",
+      "Outdoor shower",
+      "Tropical garden",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Ceiling fans",
+      "Kitchenette",
+      "Coffee maker",
+      "Refrigerator",
+      "Daily breakfast included",
+      "Daily housekeeping",
+      "Spa services available",
+      "Yoga mats",
+      "Bicycle rental",
+      "Private parking",
+      "Mosquito nets"
+    ],
+    "highlights": [
+      "Cultural immersion",
+      "Rice field views",
+      "Private pool",
+      "Daily breakfast",
+      "Popular for couples",
+      "Wellness focus",
+      "Traditional experience"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200",
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200",
+      "https://images.unsplash.com/photo-1575517111836-c4b1b57d1c40?w=1200",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Emma & James",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "Pure Balinese magic! Waking up to rice field views and the sound of nature was incredible. The traditional architecture and open-air bathroom were highlights. The included breakfast was delicious."
+      },
+      {
+        "user": "The Chen Family",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "The perfect Ubud experience. Our children loved the pool and watching the farmers in the rice fields. The villa was beautifully maintained and the staff were incredibly friendly."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "2:00 PM - 9:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Respect the natural environment",
+        "Quiet hours from 10 PM to 7 AM",
+        "Breakfast served 7-10 AM",
+        "Spa services require advance booking"
+      ]
+    },
+    "coordinates": {
+      "lat": -8.5193,
+      "lng": 115.2614
+    },
+    "propertyType": "Entire villa",
+    "spaceType": "Traditional villa",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 2,
+      "maximumNights": 60
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Pool safety equipment"
+    ],
+    "accessibilityFeatures": [
+      "Some steps throughout",
+      "Not suitable for wheelchair users"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Modern Beach Club Apartment in Canggu",
+    "location": "Bali, Indonesia",
+    "description": "Experience the vibrant Canggu lifestyle in this modern apartment located within a premium beach club resort. This stylish space features contemporary Balinese design, access to resort amenities including multiple pools, gym, and direct beach access. Perfect for digital nomads and travelers seeking both luxury amenities and the famous Canggu surf and social scene.",
+    "originalPrice": 220,
+    "discountedPrice": 185,
+    "nights": 2,
+    "guests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "area": 55,
+    "rating": 4.87,
+    "reviews": 156,
+    "host": {
+      "name": "Canggu Modern Stays",
+      "isSuperhost": true,
+      "hostingYears": 3,
+      "responseRate": 99,
+      "responseTime": "within 30 minutes",
+      "languages": ["Indonesian", "English", "Australian English"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Beach club access",
+      "Resort pools",
+      "Direct beach access",
+      "Modern design",
+      "High-speed wifi – 200 Mbps",
+      "Smart TV",
+      "Netflix",
+      "Air conditioning",
+      "Kitchenette",
+      "Coffee maker",
+      "Refrigerator",
+      "Microwave",
+      "Dedicated workspace",
+      "Resort gym",
+      "Yoga classes",
+      "Surfboard storage",
+      "Daily housekeeping",
+      "Concierge service",
+      "Security",
+      "Parking"
+    ],
+    "highlights": [
+      "Resort amenities",
+      "Beach access",
+      "Digital nomad friendly",
+      "Social atmosphere",
+      "Popular for solo travelers",
+      "Recently built",
+      "Wellness focus"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1575517111836-c4b1b57d1c40?w=1200",
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Digital Nomad Mike",
+        "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Perfect for remote work! The wifi was reliable and the dedicated workspace was comfortable. Loved having access to the beach club and pools after work hours."
+      },
+      {
+        "user": "Sophie & Lisa",
+        "userAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Great location in Canggu! The apartment was modern and clean, and the resort amenities were fantastic. Perfect base for exploring Bali's best beaches and cafes."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 10:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 2,
+      "cancellationPolicy": "Flexible",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Resort rules apply",
+        "Respect other guests in common areas",
+        "Beach club access according to resort schedule",
+        "Additional guests not permitted"
+      ]
+    },
+    "coordinates": {
+      "lat": -8.6456,
+      "lng": 115.1322
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Resort apartment",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Front desk",
+      "minimumNights": 2,
+      "maximumNights": 90
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "24/7 security"
+    ],
+    "accessibilityFeatures": [
+      "Elevator",
+      "Step-free access",
+      "Wide doorways"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Luxury Treehouse in Ubud Jungle",
+    "location": "Bali, Indonesia",
+    "description": "Experience the magic of Bali from this incredible luxury treehouse nestled in the Ubud jungle. This unique property combines adventure with luxury, featuring stunning jungle views, private pool, and elegant bamboo architecture. Wake up to the sounds of tropical birds and monkeys, then enjoy your morning coffee overlooking the lush canopy. A truly unforgettable Bali experience.",
+    "originalPrice": 450,
+    "discountedPrice": 380,
+    "nights": 2,
+    "guests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "area": 80,
+    "rating": 4.98,
+    "reviews": 73,
+    "host": {
+      "name": "Ubud Unique Stays",
+      "isSuperhost": true,
+      "hostingYears": 5,
+      "responseRate": 95,
+      "responseTime": "within 4 hours",
+      "languages": ["Indonesian", "English"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Jungle treehouse",
+      "Private infinity pool",
+      "Bamboo architecture",
+      "Jungle views",
+      "Open-air living",
+      "Outdoor bath",
+      "Sun deck",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Ceiling fans",
+      "Mini kitchen",
+      "Coffee maker",
+      "Refrigerator",
+      "Daily breakfast",
+      "Housekeeping",
+      "Yoga platform",
+      "Mosquito nets",
+      "Eco-friendly",
+      "Private access"
+    ],
+    "highlights": [
+      "Unique stay",
+      "Treehouse experience",
+      "Jungle setting",
+      "Private pool",
+      "Romantic getaway",
+      "Eco-friendly",
+      "Popular for special occasions"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200",
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200",
+      "https://images.unsplash.com/photo-1575517111836-c4b1b57d1c40?w=1200",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Honeymooners",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "The most magical honeymoon experience! Waking up in the treehouse surrounded by jungle was incredible. The infinity pool overlooking the canopy was pure paradise."
+      },
+      {
+        "user": "Nature Lovers",
+        "userAvatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "Absolutely breathtaking! The treehouse was even more beautiful than the photos. The attention to sustainable design and connection with nature was inspiring."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "2:00 PM - 8:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 2,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": false,
+      "infantsAllowed": false,
+      "additionalRules": [
+        "Not suitable for children or infants",
+        "Treehouse access requires climbing stairs",
+        "Respect the natural environment",
+        "Wildlife may be present - do not feed animals"
+      ]
+    },
+    "coordinates": {
+      "lat": -8.5098,
+      "lng": 115.2654
+    },
+    "propertyType": "Entire house",
+    "spaceType": "Treehouse",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 2,
+      "maximumNights": 14
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Emergency ladder"
+    ],
+    "accessibilityFeatures": [
+      "Not accessible",
+      "Multiple flights of stairs",
+      "Treehouse access requires climbing"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Luxury Apartment with Empire State View",
+    "location": "New York, United States",
+    "description": "Experience New York City in ultimate luxury from this stunning high-rise apartment with direct Empire State Building views. Located in Midtown Manhattan, this sophisticated space features floor-to-ceiling windows, premium finishes, and access to building amenities including fitness center, lounge, and rooftop terrace. Perfect for business travelers or tourists seeking the best of NYC.",
+    "originalPrice": 650,
+    "discountedPrice": 550,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "area": 95,
+    "rating": 4.97,
+    "reviews": 48,
+    "host": {
+      "name": "NYC Luxury Stays",
+      "isSuperhost": true,
+      "hostingYears": 5,
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish", "French"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Empire State Building view",
+      "Floor-to-ceiling windows",
+      "High-speed wifi – 1 Gbps",
+      "Smart TV",
+      "Sonos sound system",
+      "Air conditioning",
+      "Heating",
+      "Washer/Dryer in unit",
+      "Gourmet kitchen",
+      "Stainless steel appliances",
+      "Dishwasher",
+      "Wine cooler",
+      "Nespresso machine",
+      "Marble bathrooms",
+      "Rain shower",
+      "Luxury toiletries",
+      "Building gym",
+      "Rooftop terrace",
+      "Resident lounge",
+      "24/7 doorman",
+      "Concierge",
+      "Elevator",
+      "Security system"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Iconic views",
+      "Prime location",
+      "Business travel ready",
+      "Top 1% of homes",
+      "Building amenities",
+      "Popular for special occasions"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200",
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Business Executive",
+        "userAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Exceptional apartment with incredible views. The building amenities were five-star and the location was perfect for both business meetings and entertainment. Will definitely book again."
+      },
+      {
+        "user": "Anniversary Couple",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "The most magical NYC experience! Waking up to Empire State Building views was unforgettable. The apartment was luxurious and the doorman service made us feel completely taken care of."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 10:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Building rules apply - no parties",
+        "Doorman will check ID upon arrival",
+        "Guest registration required",
+        "Package receiving available"
+      ]
+    },
+    "coordinates": {
+      "lat": 40.7484,
+      "lng": -73.9857
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Luxury condo",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": false,
+      "checkinMethod": "Doorman",
+      "minimumNights": 3,
+      "maximumNights": 30
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "24/7 security",
+      "Doorman",
+      "Security cameras in common areas"
+    ],
+    "accessibilityFeatures": [
+      "Wheelchair accessible",
+      "Step-free access",
+      "Elevator",
+      "Wide entrance"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Charming Brownstone in West Village",
+    "location": "New York, United States",
+    "description": "Experience authentic New York living in this beautifully preserved West Village brownstone. This garden-level apartment features original hardwood floors, exposed brick walls, and a private backyard garden. Located on a tree-lined street in one of Manhattan's most desirable neighborhoods, you'll be steps from historic townhouses, boutique shopping, and the city's best restaurants.",
+    "originalPrice": 380,
+    "discountedPrice": 320,
+    "nights": 2,
+    "guests": 3,
+    "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": 1,
+    "area": 65,
+    "rating": 4.92,
+    "reviews": 124,
+    "host": {
+      "name": "West Village Homes",
+      "isSuperhost": true,
+      "hostingYears": 6,
+      "responseRate": 99,
+      "responseTime": "within 30 minutes",
+      "languages": ["English", "Italian"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Historic brownstone",
+      "Private garden",
+      "Exposed brick",
+      "Hardwood floors",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Heating",
+      "Washer/Dryer in building",
+      "Full kitchen",
+      "Dishwasher",
+      "Coffee maker",
+      "Wine glasses",
+      "City garden view",
+      "Original details",
+      "Books and games",
+      "Bicycle storage",
+      "Street parking available"
+    ],
+    "highlights": [
+      "Historic home",
+      "Private outdoor space",
+      "Charming neighborhood",
+      "Popular for couples",
+      "Family-friendly",
+      "Walking distance to everything",
+      "Authentic NYC experience"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200",
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Sarah & Tom",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "The perfect West Village experience! The brownstone was charming and the private garden was our favorite spot for morning coffee. The location couldn't be better."
+      },
+      {
+        "user": "NYC Native",
+        "userAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "As a New Yorker, I can say this is one of the most authentic Village experiences you can have. The exposed brick and original details were beautiful."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 10:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 3,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Respect the historic nature of the building",
+        "Garden usage until 10 PM",
+        "Quiet hours from 10 PM to 8 AM",
+        "Recycling must be sorted"
+      ]
+    },
+    "coordinates": {
+      "lat": 40.7336,
+      "lng": -74.0027
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Garden apartment",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Smart lock",
+      "minimumNights": 2,
+      "maximumNights": 45
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Ground floor access",
+      "Step-free access",
+      "Wide entrance"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Modern Loft in Williamsburg with Brooklyn Views",
+    "location": "New York, United States",
+    "description": "Discover Brooklyn's creative energy in this spacious industrial loft in the heart of Williamsburg. This converted factory space features high ceilings, large windows, and authentic industrial details. Located just blocks from the waterfront and Bedford Avenue, you'll be at the center of Brooklyn's art, music, and culinary scenes while enjoying stunning Manhattan skyline views.",
+    "originalPrice": 295,
+    "discountedPrice": 245,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 1,
+    "beds": 3,
+    "bathrooms": 1,
+    "area": 110,
+    "rating": 4.89,
+    "reviews": 167,
+    "host": {
+      "name": "Brooklyn Creative Spaces",
+      "isSuperhost": true,
+      "hostingYears": 4,
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Industrial loft",
+      "High ceilings",
+      "Large windows",
+      "City views",
+      "High-speed wifi",
+      "Smart TV",
+      "Record player",
+      "Vinyl collection",
+      "Air conditioning",
+      "Heating",
+      "Washer/Dryer in unit",
+      "Full kitchen",
+      "Dishwasher",
+      "Espresso machine",
+      "Work desk",
+      "Art collection",
+      "Bicycle storage",
+      "Elevator",
+      "Security system"
+    ],
+    "highlights": [
+      "Creative space",
+      "Industrial design",
+      "Popular for long stays",
+      "Business travel ready",
+      "Family-friendly",
+      "Great location",
+      "Recently renovated"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200",
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Creative Professional",
+        "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "The perfect Brooklyn loft! The industrial details and high ceilings created an inspiring space. The record player and vinyl collection were amazing touches."
+      },
+      {
+        "user": "Williamsburg Explorer",
+        "userAvatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Great location in the heart of Williamsburg. The loft was spacious and had everything we needed. Loved being walking distance to so many great restaurants and shops."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 11:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Flexible",
+      "smokingAllowed": false,
+      "petsAllowed": true,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Pets allowed with prior approval and fee",
+        "No parties or events",
+        "Respect building neighbors",
+        "Record player usage instructions provided"
+      ]
+    },
+    "coordinates": {
+      "lat": 40.7181,
+      "lng": -73.9602
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Loft",
+    "hostingDetails": {
+      "instantBook": true,
+      "selfCheckIn": true,
+      "checkinMethod": "Keypad",
+      "minimumNights": 2,
+      "maximumNights": 60
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher"
+    ],
+    "accessibilityFeatures": [
+      "Elevator",
+      "Step-free access"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Luxury Penthouse with Central Park Views",
+    "location": "New York, United States",
+    "description": "Experience New York City's ultimate luxury in this breathtaking penthouse with direct Central Park views. Located on the Upper West Side, this sophisticated duplex features a private rooftop terrace, designer interiors, and premium finishes throughout. With 360-degree city views, gourmet kitchen, and access to building amenities, this is the perfect NYC retreat for discerning travelers.",
+    "originalPrice": 1200,
+    "discountedPrice": 980,
+    "nights": 2,
+    "guests": 6,
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 3,
+    "area": 220,
+    "rating": 4.99,
+    "reviews": 29,
+    "host": {
+      "name": "NYC Premier Stays",
+      "isSuperhost": true,
+      "hostingYears": 7,
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "French", "Mandarin"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Central Park views",
+      "Private rooftop terrace",
+      "Duplex penthouse",
+      "Floor-to-ceiling windows",
+      "High-speed wifi – 1 Gbps",
+      "Smart home system",
+      "Home theater",
+      "Wine cellar",
+      "Gourmet kitchen",
+      "Professional appliances",
+      "Dishwasher",
+      "Wine cooler",
+      "Marble bathrooms",
+      "Steam shower",
+      "Heated floors",
+      "Washer/Dryer",
+      "Luxury linens",
+      "Building gym",
+      "Pool",
+      "Spa",
+      "24/7 doorman",
+      "Concierge",
+      "Private elevator",
+      "Security system"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Central Park views",
+      "Private terrace",
+      "Penthouse",
+      "Top 1% of homes",
+      "Building amenities",
+      "Popular for special occasions"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200",
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Family Celebration",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "Absolutely spectacular! The Central Park views from the rooftop terrace were worth every penny. Our family celebration was perfect in this luxurious space."
+      },
+      {
+        "user": "Business Leaders",
+        "userAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "The ultimate NYC penthouse. The attention to detail and luxury amenities were exceptional. Perfect for both business entertainment and personal relaxation."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 9:00 PM",
+      "checkOut": "12:00 PM",
+      "maxGuests": 6,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": true,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Events require prior approval and additional fee",
+        "Rooftop terrace usage guidelines",
+        "Doorman will assist with arrival",
+        "Additional services available through concierge"
+      ]
+    },
+    "coordinates": {
+      "lat": 40.7851,
+      "lng": -73.9683
+    },
+    "propertyType": "Entire apartment",
+    "spaceType": "Penthouse",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Doorman",
+      "minimumNights": 4,
+      "maximumNights": 30
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Security system",
+      "24/7 security",
+      "Doorman"
+    ],
+    "accessibilityFeatures": [
+      "Elevator",
+      "Step-free access",
+      "Wide doorways"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Luxury Villa with Ocean Views in Santorini",
+    "location": "Santorini, Greece",
+    "description": "Experience the magic of Santorini from this stunning luxury villa carved into the caldera cliffs. This traditional cave house features whitewashed architecture, infinity pool, and breathtaking views of the Aegean Sea and famous Santorini sunset. Located in Imerovigli, this villa offers complete privacy and luxury with modern amenities while maintaining authentic Cycladic charm.",
+    "originalPrice": 780,
+    "discountedPrice": 650,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "area": 120,
+    "rating": 4.98,
+    "reviews": 56,
+    "host": {
+      "name": "Santorini Luxury Villas",
+      "isSuperhost": true,
+      "hostingYears": 8,
+      "responseRate": 97,
+      "responseTime": "within 2 hours",
+      "languages": ["Greek", "English", "French", "German"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Caldera views",
+      "Infinity pool",
+      "Traditional cave house",
+      "Whitewashed architecture",
+      "Sunset views",
+      "Private terrace",
+      "Outdoor dining",
+      "BBQ",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Heating",
+      "Kitchenette",
+      "Coffee maker",
+      "Mini bar",
+      "Daily housekeeping",
+      "Concierge service",
+      "Welcome basket",
+      "Luxury toiletries",
+      "Hair dryer",
+      "Safe",
+      "Private parking"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Caldera views",
+      "Infinity pool",
+      "Santorini sunset",
+      "Popular for honeymoons",
+      "Top 1% of homes",
+      "Traditional architecture"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200",
+      "https://images.unsplash.com/photo-1533090368676-1fd25485db88?w=1200",
+      "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=1200",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Honeymoon Couple",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Absolute paradise! The villa exceeded all expectations. Watching the famous Santorini sunset from our infinity pool was the most magical experience of our lives."
+      },
+      {
+        "user": "Anniversary Celebration",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "The most beautiful place we've ever stayed. The traditional cave house was cool and comfortable, and the views were breathtaking. The staff were incredibly attentive."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 9:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Respect the quiet environment",
+        "Pool safety rules must be followed",
+        "Additional cleaning available upon request",
+        "Concierge can arrange tours and transportation"
+      ]
+    },
+    "coordinates": {
+      "lat": 36.4295,
+      "lng": 25.4265
+    },
+    "propertyType": "Entire villa",
+    "spaceType": "Cave house",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 3,
+      "maximumNights": 21
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Safe"
+    ],
+    "accessibilityFeatures": [
+      "Not suitable for wheelchair users",
+      "Multiple steps throughout",
+      "Cliffside location"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Traditional Windmill with Sea Views in Mykonos",
+    "location": "Mykonos, Greece",
+    "description": "Experience the iconic Mykonos lifestyle in this beautifully restored traditional windmill. This unique property offers 360-degree views of the Aegean Sea and Mykonos Town, featuring original stone architecture combined with modern luxury amenities. Located just a short walk from the famous windmills and Little Venice, this is the ultimate Mykonos experience for those seeking authenticity and luxury.",
+    "originalPrice": 620,
+    "discountedPrice": 520,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "area": 110,
+    "rating": 4.96,
+    "reviews": 43,
+    "host": {
+      "name": "Mykonos Unique Stays",
+      "isSuperhost": true,
+      "hostingYears": 6,
+      "responseRate": 98,
+      "responseTime": "within 4 hours",
+      "languages": ["Greek", "English", "Italian"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Traditional windmill",
+      "Sea views",
+      "Mykonos Town views",
+      "Rooftop terrace",
+      "Original stonework",
+      "Circular rooms",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Heating",
+      "Kitchenette",
+      "Coffee maker",
+      "Mini refrigerator",
+      "Welcome drinks",
+      "Daily cleaning",
+      "Concierge service",
+      "Luxury linens",
+      "Hair dryer",
+      "Safe",
+      "Private entrance"
+    ],
+    "highlights": [
+      "Unique stay",
+      "Historic building",
+      "Iconic views",
+      "Popular for special occasions",
+      "Walking distance to town",
+      "Traditional architecture",
+      "Romantic getaway"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1533090368676-1fd25485db88?w=1200",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200",
+      "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=1200",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Island Lovers",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "The most unique and magical place we've ever stayed! Sleeping in a traditional windmill with 360-degree sea views was incredible. The location was perfect for exploring Mykonos Town."
+      },
+      {
+        "user": "Greek Experience",
+        "userAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "Authentic Mykonos at its best! The windmill was beautifully restored with modern comforts while maintaining its historic character. The rooftop terrace was perfect for sunset cocktails."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 8:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Circular rooms have unique layouts",
+        "Rooftop access requires care",
+        "Respect the historic nature of the building",
+        "Windmill mechanism is decorative only"
+      ]
+    },
+    "coordinates": {
+      "lat": 37.4467,
+      "lng": 25.3289
+    },
+    "propertyType": "Entire house",
+    "spaceType": "Windmill",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 3,
+      "maximumNights": 14
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Safe"
+    ],
+    "accessibilityFeatures": [
+      "Not suitable for wheelchair users",
+      "Spiral staircase",
+      "Multiple levels"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Seaside Cave House in Crete",
+    "location": "Crete, Greece",
+    "description": "Discover unique coastal living in this authentic seaside cave house on the beautiful island of Crete. This remarkable property is carved directly into the coastal cliffs, offering direct access to a private pebble beach and crystal-clear waters. Featuring traditional Greek architecture with modern comforts, this cave house provides a truly unforgettable Mediterranean experience.",
+    "originalPrice": 420,
+    "discountedPrice": 360,
+    "nights": 2,
+    "guests": 4,
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "area": 130,
+    "rating": 4.93,
+    "reviews": 78,
+    "host": {
+      "name": "Crete Coastal Homes",
+      "isSuperhost": true,
+      "hostingYears": 7,
+      "responseRate": 96,
+      "responseTime": "within 4 hours",
+      "languages": ["Greek", "English", "German"],
+      "verifications": ["Email", "Phone", "Government ID"]
+    },
+    "amenities": [
+      "Seaside cave house",
+      "Direct beach access",
+      "Sea views",
+      "Private terrace",
+      "Outdoor shower",
+      "Traditional architecture",
+      "Stone walls",
+      "High-speed wifi",
+      "Smart TV",
+      "Air conditioning",
+      "Heating",
+      "Full kitchen",
+      "Coffee maker",
+      "Dishwasher",
+      "Welcome basket with local products",
+      "Beach equipment",
+      "Snorkeling gear",
+      "Outdoor dining",
+      "BBQ",
+      "Parking"
+    ],
+    "highlights": [
+      "Unique stay",
+      "Beachfront",
+      "Cave house experience",
+      "Family-friendly",
+      "Popular for swimming",
+      "Traditional architecture",
+      "Natural cooling"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=1200",
+      "https://images.unsplash.com/photo-1533090368676-1fd25485db88?w=1200",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Adventure Family",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "The most amazing family vacation! Our children loved the cave house and direct beach access. Swimming right from our terrace was incredible. The natural cooling of the cave was perfect for hot days."
+      },
+      {
+        "user": "Nature Lovers",
+        "userAvatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "Absolute paradise! Waking up to the sound of waves and swimming before breakfast was magical. The cave house was beautifully designed with every comfort considered."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "3:00 PM - 9:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 4,
+      "cancellationPolicy": "Moderate",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": false,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Beach access requires care on steps",
+        "Sea conditions can vary - swim at own risk",
+        "Respect the natural environment",
+        "Snorkeling equipment provided for guest use"
+      ]
+    },
+    "coordinates": {
+      "lat": 35.2401,
+      "lng": 24.8093
+    },
+    "propertyType": "Entire house",
+    "spaceType": "Cave house",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 3,
+      "maximumNights": 21
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Life jackets"
+    ],
+    "accessibilityFeatures": [
+      "Not suitable for wheelchair users",
+      "Cliffside location",
+      "Steps to beach"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Luxury Villa with Private Beach in Corfu",
+    "location": "Corfu, Greece",
+    "description": "Experience the ultimate Greek island luxury in this stunning villa with private beach access on the beautiful island of Corfu. This property features traditional Venetian architecture, infinity pool, and panoramic Ionian Sea views. With lush gardens, multiple terraces, and premium amenities, this villa offers complete privacy and luxury in one of Greece's most beautiful destinations.",
+    "originalPrice": 950,
+    "discountedPrice": 780,
+    "nights": 2,
+    "guests": 8,
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 4,
+    "area": 350,
+    "rating": 4.99,
+    "reviews": 35,
+    "host": {
+      "name": "Corfu Exclusive Villas",
+      "isSuperhost": true,
+      "hostingYears": 9,
+      "responseRate": 95,
+      "responseTime": "within 2 hours",
+      "languages": ["Greek", "English", "Italian", "French"],
+      "verifications": ["Email", "Phone", "Government ID", "Professional host"]
+    },
+    "amenities": [
+      "Private beach access",
+      "Infinity pool",
+      "Venetian architecture",
+      "Sea views",
+      "Lush gardens",
+      "Multiple terraces",
+      "Outdoor kitchen",
+      "BBQ area",
+      "High-speed wifi",
+      "Smart home system",
+      "Home cinema",
+      "Wine cellar",
+      "Gourmet kitchen",
+      "Professional appliances",
+      "Daily housekeeping",
+      "Private chef available",
+      "Concierge service",
+      "Security",
+      "Gated property",
+      "Parking",
+      "Boat mooring available"
+    ],
+    "highlights": [
+      "Luxury category",
+      "Private beach",
+      "Infinity pool",
+      "Venetian architecture",
+      "Popular for groups",
+      "Top 1% of homes",
+      "Island paradise"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+      "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=1200",
+      "https://images.unsplash.com/photo-1533090368676-1fd25485db88?w=1200",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200"
+    ],
+    "reviewsList": [
+      {
+        "user": "Large Family Gathering",
+        "userAvatar": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=150",
+        "rating": 5,
+        "date": "3 weeks ago",
+        "comment": "The perfect family vacation! The villa was spectacular with something for everyone. The private beach was incredible and the infinity pool was the center of our days. The staff were exceptional."
+      },
+      {
+        "user": "Special Celebration",
+        "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "Absolute perfection! Every detail of this villa was luxurious. The Venetian architecture was beautiful and the views were breathtaking. Our celebration was unforgettable thanks to this incredible property."
+      }
+    ],
+    "houseRules": {
+      "checkIn": "4:00 PM - 8:00 PM",
+      "checkOut": "11:00 AM",
+      "maxGuests": 8,
+      "cancellationPolicy": "Strict",
+      "smokingAllowed": false,
+      "petsAllowed": false,
+      "eventsAllowed": true,
+      "childrenAllowed": true,
+      "infantsAllowed": true,
+      "additionalRules": [
+        "Events require prior approval and additional fee",
+        "Beach safety rules must be followed",
+        "Staff available for additional services",
+        "Boat mooring available with advance notice"
+      ]
+    },
+    "coordinates": {
+      "lat": 39.6243,
+      "lng": 19.9217
+    },
+    "propertyType": "Entire villa",
+    "spaceType": "Luxury villa",
+    "hostingDetails": {
+      "instantBook": false,
+      "selfCheckIn": false,
+      "checkinMethod": "Host greets you",
+      "minimumNights": 5,
+      "maximumNights": 90
+    },
+    "safetyFeatures": [
+      "Smoke alarm",
+      "Carbon monoxide alarm",
+      "First aid kit",
+      "Fire extinguisher",
+      "Security system",
+      "Gated property",
+      "24/7 security contact"
+    ],
+    "accessibilityFeatures": [
+      "Multiple levels",
+      "Some steps throughout",
+      "Not fully wheelchair accessible"
+    ]
+  }
+]

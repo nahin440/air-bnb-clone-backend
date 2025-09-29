@@ -1,0 +1,1543 @@
+[
+  {
+    "_id": "svc001",
+    "title": "Luxury Deep Cleaning Service",
+    "description": "Premium sanitization and deep cleaning for high-end vacation rentals between guest stays. Our expert team uses hospital-grade disinfectants and follows a 75-point checklist to ensure every surface is thoroughly cleaned and sanitized. Perfect for luxury properties requiring impeccable cleanliness standards.",
+    "category": "Cleaning Services",
+    "price": 145,
+    "currency": "USD",
+    "duration": "3-4 hours",
+    "rating": 4.9,
+    "reviews": 267,
+    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Major metropolitan areas",
+    "serviceArea": ["New York", "Los Angeles", "Chicago", "Miami", "San Francisco"],
+    "provider": {
+      "name": "EliteClean Pro",
+      "verified": true,
+      "responseTime": "45 minutes",
+      "yearsInBusiness": 8,
+      "totalServices": 12500,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Hospital-grade sanitization",
+      "Premium linen service",
+      "Amenity restocking",
+      "Quality assurance check",
+      "Eco-friendly cleaning products",
+      "75-point inspection checklist",
+      "UV light sanitization"
+    ],
+    "availability": "24/7",
+    "minNotice": "3 hours",
+    "cancellationPolicy": "flexible",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Deep cleaning of all surfaces",
+      "Bathroom sanitization",
+      "Kitchen deep clean",
+      "Floor cleaning and mopping",
+      "Dusting of all surfaces",
+      "Window cleaning",
+      "Trash removal"
+    ],
+    "whatsNotIncluded": [
+      "Wall washing",
+      "Carpet cleaning",
+      "Exterior window cleaning"
+    ],
+    "requirements": [
+      "Access to property",
+      "Running water",
+      "Electricity"
+    ],
+    "tags": ["deep cleaning", "sanitization", "luxury", "vacation rental", "professional"],
+    "popular": true,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc002",
+    "title": "Professional Real Estate Photography",
+    "description": "Stunning professional photography to maximize your property's appeal and booking rates. Our certified photographers use state-of-the-art equipment and advanced editing techniques to showcase your property in the best light. Includes virtual tour and social media optimized shots.",
+    "category": "Photography Services",
+    "price": 225,
+    "currency": "USD",
+    "duration": "2-3 hours",
+    "rating": 4.8,
+    "reviews": 189,
+    "image": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "National coverage",
+    "serviceArea": ["All major cities", "Suburban areas", "Resort destinations"],
+    "provider": {
+      "name": "LuxuryShot Studios",
+      "verified": true,
+      "responseTime": "1 hour",
+      "yearsInBusiness": 12,
+      "totalServices": 8900,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "25+ professionally edited photos",
+      "360° virtual tour included",
+      "48-hour delivery guarantee",
+      "Social media optimized shots",
+      "Twilight photography",
+      "Aerial drone shots (optional)",
+      "Floor plan creation"
+    ],
+    "availability": "Weekdays 9AM-6PM",
+    "minNotice": "48 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Professional photography session",
+      "25 high-resolution edited photos",
+      "360° virtual tour",
+      "Social media images",
+      "Online gallery",
+      "Rights to all images"
+    ],
+    "whatsNotIncluded": [
+      "Video tour",
+      "Aerial drone photography",
+      "Twilight shoots"
+    ],
+    "requirements": [
+      "Property must be cleaned and staged",
+      "Good lighting conditions",
+      "Access to all rooms"
+    ],
+    "tags": ["photography", "real estate", "virtual tour", "professional", "marketing"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc003",
+    "title": "24/7 Emergency Repair Response",
+    "description": "Immediate urgent maintenance and repair solutions for critical property issues. Our certified technicians are available round-the-clock to handle emergencies including plumbing leaks, electrical issues, HVAC failures, and lockouts. Fast response with guaranteed workmanship.",
+    "category": "Maintenance Services",
+    "price": 115,
+    "currency": "USD",
+    "duration": "1-2 hours",
+    "rating": 4.7,
+    "reviews": 324,
+    "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581092939875-1e0d1d15543b?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Urban centers",
+    "serviceArea": ["Major metropolitan areas", "Downtown districts", "Urban cores"],
+    "provider": {
+      "name": "RapidFix Solutions",
+      "verified": true,
+      "responseTime": "25 minutes",
+      "yearsInBusiness": 15,
+      "totalServices": 21500,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Emergency priority service",
+      "Certified technicians",
+      "Warranty on all repairs",
+      "Transparent pricing",
+      "24/7 availability",
+      "Multiple trade experts",
+      "Digital reporting"
+    ],
+    "availability": "24/7 emergency service",
+    "minNotice": "Immediate response",
+    "cancellationPolicy": "strict",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Emergency repair assessment",
+      "Labor for repairs",
+      "Basic parts and materials",
+      "Digital work report",
+      "90-day warranty"
+    ],
+    "whatsNotIncluded": [
+      "Major replacement parts",
+      "Specialized equipment rental",
+      "Permit fees"
+    ],
+    "requirements": [
+      "Clear access to problem area",
+      "Payment method on file",
+      "Emergency contact availability"
+    ],
+    "tags": ["emergency", "repair", "maintenance", "24/7", "urgent"],
+    "popular": true,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc004",
+    "title": "Premium Guest Concierge",
+    "description": "Luxury guest experience management with personalized local recommendations and 24/7 support. Our dedicated guest managers provide white-glove service including experience booking, restaurant reservations, transportation arrangements, and personalized welcome packages.",
+    "category": "Guest Services",
+    "price": 275,
+    "currency": "USD",
+    "duration": "Monthly subscription",
+    "rating": 4.9,
+    "reviews": 156,
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Premium destinations",
+    "serviceArea": ["Luxury resorts", "High-end urban areas", "Vacation destinations"],
+    "provider": {
+      "name": "EliteConcierge Co",
+      "verified": true,
+      "responseTime": "10 minutes",
+      "yearsInBusiness": 6,
+      "totalServices": 3400,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Dedicated guest manager",
+      "Personalized local guides",
+      "24/7 multilingual support",
+      "Experience booking",
+      "Restaurant reservations",
+      "Transportation arrangements",
+      "Custom welcome packages"
+    ],
+    "availability": "24/7 concierge",
+    "minNotice": "5 days",
+    "cancellationPolicy": "flexible",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Dedicated concierge manager",
+      "24/7 guest support",
+      "Personalized recommendations",
+      "Booking services",
+      "Multilingual support",
+      "Monthly performance report"
+    ],
+    "whatsNotIncluded": [
+      "Actual experience costs",
+      "Transportation costs",
+      "Meal expenses"
+    ],
+    "requirements": [
+      "Property information",
+      "Guest contact details",
+      "Local preferences"
+    ],
+    "tags": ["concierge", "luxury", "guest experience", "premium", "hospitality"],
+    "popular": false,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc005",
+    "title": "Luxury Linen & Laundry Service",
+    "description": "Premium linen and laundry service with eco-friendly luxury detergents and organic cotton linens. We provide fresh, professionally cleaned linens delivered directly to your property with express same-day service for last-minute turnovers.",
+    "category": "Cleaning Services",
+    "price": 75,
+    "currency": "USD",
+    "duration": "Same-day service",
+    "rating": 4.8,
+    "reviews": 243,
+    "image": "https://images.unsplash.com/photo-1582735689256-69e1886c7db4?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1582735689256-69e1886c7db4?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581548104563-65a7b5765ce6?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Metropolitan regions",
+    "serviceArea": ["Urban centers", "Metro areas", "Downtown districts"],
+    "provider": {
+      "name": "PureLinens Ltd",
+      "verified": true,
+      "responseTime": "90 minutes",
+      "yearsInBusiness": 10,
+      "totalServices": 18700,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Organic cotton linens",
+      "Hypoallergenic processing",
+      "Express delivery",
+      "Sustainable practices",
+      "Luxury detergent options",
+      "Custom folding service",
+      "Inventory management"
+    ],
+    "availability": "Daily 6AM-10PM",
+    "minNotice": "4 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Linen pickup and delivery",
+      "Professional laundering",
+      "Eco-friendly detergents",
+      "Quality inspection",
+      "Fresh packaging",
+      "Inventory tracking"
+    ],
+    "whatsNotIncluded": [
+      "Stain removal guarantee",
+      "Special fabric treatments",
+      "Dry cleaning services"
+    ],
+    "requirements": [
+      "Access for pickup/delivery",
+      "Clean linens ready for pickup",
+      "Clear instructions"
+    ],
+    "tags": ["linen", "laundry", "eco-friendly", "premium", "same-day"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc006",
+    "title": "Smart Home Automation Setup",
+    "description": "Professional smart lock and home automation system installation for modern rental properties. Our certified technicians install and configure smart locks, thermostats, lighting, and security systems with comprehensive guest access training and ongoing technical support.",
+    "category": "Technology Services",
+    "price": 185,
+    "currency": "USD",
+    "duration": "2 hours",
+    "rating": 4.7,
+    "reviews": 198,
+    "image": "https://images.unsplash.com/photo-1558002038-10559076df4d?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1558002038-10559076df4d?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1558618666-fcd25856cd61?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Service area dependent",
+    "serviceArea": ["Tech-enabled cities", "Urban areas", "Smart home markets"],
+    "provider": {
+      "name": "SmartHome Tech",
+      "verified": true,
+      "responseTime": "3 hours",
+      "yearsInBusiness": 7,
+      "totalServices": 5600,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Expert installation",
+      "Mobile app configuration",
+      "Guest access training",
+      "Technical support",
+      "Multiple device integration",
+      "Remote management setup",
+      "Backup access solutions"
+    ],
+    "availability": "Business hours",
+    "minNotice": "72 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Professional installation",
+      "Device configuration",
+      "Mobile app setup",
+      "Guest instruction guide",
+      "30-day support",
+      "Troubleshooting training"
+    ],
+    "whatsNotIncluded": [
+      "Smart devices and hardware",
+      "Monthly service fees",
+      "Extended warranties"
+    ],
+    "requirements": [
+      "Compatible devices",
+      "WiFi network access",
+      "Power outlets available"
+    ],
+    "tags": ["smart home", "automation", "technology", "installation", "modern"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc007",
+    "title": "Professional Landscape & Pool Maintenance",
+    "description": "Expert outdoor space maintenance and comprehensive pool servicing for luxury rental properties. Our certified horticulturists and pool technicians provide seasonal landscaping, chemical balancing, equipment maintenance, and custom care plans tailored to your property's needs.",
+    "category": "Maintenance Services",
+    "price": 95,
+    "currency": "USD",
+    "duration": "Weekly maintenance",
+    "rating": 4.6,
+    "reviews": 187,
+    "image": "https://images.unsplash.com/photo-1560743173-567a3b5658b1?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1560743173-567a3b5658b1?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1584267385494-9fdd9a71ad75?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Selected regions",
+    "serviceArea": ["Resort areas", "Luxury suburbs", "Vacation destinations"],
+    "provider": {
+      "name": "GardenCare Pro",
+      "verified": true,
+      "responseTime": "5 hours",
+      "yearsInBusiness": 12,
+      "totalServices": 8900,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Seasonal landscaping",
+      "Pool chemical balance",
+      "Equipment maintenance",
+      "Custom care plans",
+      "Irrigation system checks",
+      "Pest control integration",
+      "Monthly health reports"
+    ],
+    "availability": "Weekdays 7AM-7PM",
+    "minNotice": "5 days",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Weekly lawn maintenance",
+      "Pool cleaning and balancing",
+      "Equipment inspection",
+      "Seasonal plant care",
+      "Irrigation monitoring",
+      "Monthly maintenance report"
+    ],
+    "whatsNotIncluded": [
+      "Major equipment repairs",
+      "Plant replacement",
+      "Hardscape repairs"
+    ],
+    "requirements": [
+      "Access to outdoor areas",
+      "Pool equipment access",
+      "Water source available"
+    ],
+    "tags": ["landscaping", "pool", "maintenance", "outdoor", "weekly"],
+    "popular": false,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc008",
+    "title": "Complete Property Management Suite",
+    "description": "End-to-end property management including marketing, guest operations, revenue optimization, and performance reporting. Our comprehensive service handles everything from listing optimization to guest communication and maintenance coordination.",
+    "category": "Management Services",
+    "price": 395,
+    "currency": "USD",
+    "duration": "Monthly comprehensive",
+    "rating": 4.9,
+    "reviews": 278,
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Nationwide service",
+    "serviceArea": ["All serviceable areas", "Major markets", "Vacation destinations"],
+    "provider": {
+      "name": "TotalCare Management",
+      "verified": true,
+      "responseTime": "45 minutes",
+      "yearsInBusiness": 15,
+      "totalServices": 12500,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Full-service management",
+      "Revenue optimization",
+      "Guest vetting process",
+      "Performance reporting",
+      "24/7 guest support",
+      "Maintenance coordination",
+      "Financial reporting"
+    ],
+    "availability": "24/7 management",
+    "minNotice": "10 days",
+    "cancellationPolicy": "strict",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Property marketing",
+      "Guest communication",
+      "Booking management",
+      "Revenue optimization",
+      "Maintenance coordination",
+      "Financial reporting",
+      "24/7 support"
+    ],
+    "whatsNotIncluded": [
+      "Cleaning services",
+      "Maintenance costs",
+      "Platform fees"
+    ],
+    "requirements": [
+      "Property access",
+      "Owner cooperation",
+      "Required documentation"
+    ],
+    "tags": ["management", "full-service", "premium", "comprehensive", "professional"],
+    "popular": true,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc009",
+    "title": "Airbnb Listing Optimization",
+    "description": "Professional listing optimization to increase visibility and booking rates across all major platforms. Our experts analyze your competition, optimize your pricing strategy, enhance your description and photos, and implement proven SEO techniques to maximize your property's performance.",
+    "category": "Marketing Services",
+    "price": 89,
+    "currency": "USD",
+    "duration": "2 hours",
+    "rating": 4.8,
+    "reviews": 165,
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Online service",
+    "serviceArea": ["All locations", "Online service", "Remote consultation"],
+    "provider": {
+      "name": "RentBoost Pro",
+      "verified": true,
+      "responseTime": "2 hours",
+      "yearsInBusiness": 5,
+      "totalServices": 3200,
+      "insuranceCovered": false,
+      "backgroundChecked": true
+    },
+    "features": [
+      "SEO optimization",
+      "Competitive pricing analysis",
+      "Description enhancement",
+      "Performance tracking",
+      "A/B testing setup",
+      "Review response templates",
+      "Monthly optimization updates"
+    ],
+    "availability": "Weekdays 8AM-8PM",
+    "minNotice": "24 hours",
+    "cancellationPolicy": "flexible",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Listing audit",
+      "SEO optimization",
+      "Pricing analysis",
+      "Description rewrite",
+      "Photo optimization",
+      "Performance tracking",
+      "30-day support"
+    ],
+    "whatsNotIncluded": [
+      "Photography services",
+      "Platform fees",
+      "Ongoing management"
+    ],
+    "requirements": [
+      "Existing listing",
+      "Access to listing account",
+      "Property information"
+    ],
+    "tags": ["optimization", "marketing", "SEO", "pricing", "listing"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc010",
+    "title": "Furniture Assembly Service",
+    "description": "Professional furniture assembly and setup for rental properties. Our experienced technicians efficiently assemble all types of furniture including beds, desks, chairs, and storage units. We handle everything from unboxing to final placement and cleanup.",
+    "category": "Setup Services",
+    "price": 65,
+    "currency": "USD",
+    "duration": "1-3 hours",
+    "rating": 4.7,
+    "reviews": 142,
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Major cities",
+    "serviceArea": ["Urban centers", "Metro areas", "Serviceable suburbs"],
+    "provider": {
+      "name": "QuickAssemble Pro",
+      "verified": true,
+      "responseTime": "4 hours",
+      "yearsInBusiness": 8,
+      "totalServices": 7600,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Expert assembly",
+      "Tool-free service",
+      "Quality check",
+      "Waste removal",
+      "Furniture placement",
+      "Protective measures",
+      "Cleanup service"
+    ],
+    "availability": "Weekdays 7AM-9PM",
+    "minNotice": "48 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Furniture assembly",
+      "Quality inspection",
+      "Packaging removal",
+      "Basic cleanup",
+      "Furniture placement",
+      "Assembly warranty"
+    ],
+    "whatsNotIncluded": [
+      "Furniture delivery",
+      "Heavy lifting beyond capacity",
+      "Wall mounting"
+    ],
+    "requirements": [
+      "Furniture on-site",
+      "Clear workspace",
+      "Access to property"
+    ],
+    "tags": ["assembly", "furniture", "setup", "professional", "efficient"],
+    "popular": false,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc011",
+    "title": "Professional Window Cleaning",
+    "description": "Crystal clear window cleaning for enhanced property appeal and natural light optimization. Our streak-free cleaning service includes both interior and exterior windows using eco-friendly solutions and professional equipment for spotless results.",
+    "category": "Cleaning Services",
+    "price": 120,
+    "currency": "USD",
+    "duration": "1-2 hours",
+    "rating": 4.8,
+    "reviews": 98,
+    "image": "https://images.unsplash.com/photo-1578321268613-0c8d53baf6c9?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1578321268613-0c8d53baf6c9?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Urban areas",
+    "serviceArea": ["City centers", "Urban districts", "Metro regions"],
+    "provider": {
+      "name": "CrystalView Cleaners",
+      "verified": true,
+      "responseTime": "6 hours",
+      "yearsInBusiness": 9,
+      "totalServices": 5400,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Streak-free finish",
+      "Eco-friendly solutions",
+      "Interior & exterior",
+      "Regular maintenance plans",
+      "Hard water stain removal",
+      "Screen cleaning",
+      "Track cleaning"
+    ],
+    "availability": "Weekdays 8AM-6PM",
+    "minNotice": "72 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Interior window cleaning",
+      "Exterior window cleaning",
+      "Screen cleaning",
+      "Track cleaning",
+      "Streak-free guarantee",
+      "Eco-friendly products"
+    ],
+    "whatsNotIncluded": [
+      "Window repair",
+      "Paint removal",
+      "High-rise exterior (over 2 stories)"
+    ],
+    "requirements": [
+      "Access to all windows",
+      "Clear window areas",
+      "Safe working conditions"
+    ],
+    "tags": ["windows", "cleaning", "streak-free", "professional", "eco-friendly"],
+    "popular": false,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc012",
+    "title": "HVAC Maintenance Service",
+    "description": "Professional heating and cooling system maintenance and repair to ensure optimal performance and energy efficiency. Our certified HVAC technicians perform comprehensive system inspections, filter replacements, and performance optimization for all major brands.",
+    "category": "Maintenance Services",
+    "price": 135,
+    "currency": "USD",
+    "duration": "2-3 hours",
+    "rating": 4.7,
+    "reviews": 213,
+    "image": "https://images.unsplash.com/photo-1583413230540-68d847c3c0da?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1583413230540-68d847c3c0da?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Service areas vary",
+    "serviceArea": ["Climate-controlled regions", "Urban areas", "Serviceable suburbs"],
+    "provider": {
+      "name": "ClimateControl Experts",
+      "verified": true,
+      "responseTime": "8 hours",
+      "yearsInBusiness": 14,
+      "totalServices": 11200,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "System inspection",
+      "Filter replacement",
+      "Performance optimization",
+      "Emergency repairs",
+      "Energy efficiency audit",
+      "Duct inspection",
+      "Thermostat calibration"
+    ],
+    "availability": "Weekdays 7AM-7PM",
+    "minNotice": "5 days",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Comprehensive system inspection",
+      "Filter replacement",
+      "Performance testing",
+      "Basic cleaning",
+      "Efficiency report",
+      "Maintenance recommendations"
+    ],
+    "whatsNotIncluded": [
+      "Major parts replacement",
+      "Refrigerant recharge",
+      "Duct cleaning"
+    ],
+    "requirements": [
+      "Access to HVAC system",
+      "Clear workspace",
+      "System power available"
+    ],
+    "tags": ["HVAC", "maintenance", "heating", "cooling", "professional"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc013",
+    "title": "Professional Carpet Cleaning",
+    "description": "Deep carpet cleaning and stain removal for rental properties using advanced steam cleaning technology. Our service removes deep-seated dirt, allergens, and stains while protecting carpet fibers and extending their lifespan.",
+    "category": "Cleaning Services",
+    "price": 155,
+    "currency": "USD",
+    "duration": "2-4 hours",
+    "rating": 4.8,
+    "reviews": 176,
+    "image": "https://images.unsplash.com/photo-1583413230540-68d847c3c0da?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1583413230540-68d847c3c0da?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581548104563-65a7b5765ce6?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Major service areas",
+    "serviceArea": ["Urban centers", "Metro regions", "Serviceable areas"],
+    "provider": {
+      "name": "FreshCarpet Solutions",
+      "verified": true,
+      "responseTime": "5 hours",
+      "yearsInBusiness": 11,
+      "totalServices": 8300,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Steam cleaning technology",
+      "Stain removal guarantee",
+      "Allergen reduction",
+      "Quick drying formula",
+      "Eco-friendly solutions",
+      "Odor elimination",
+      "Fiber protection"
+    ],
+    "availability": "Weekdays 8AM-8PM",
+    "minNotice": "72 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Deep steam cleaning",
+      "Stain treatment",
+      "Pre-treatment application",
+      "Odor neutralization",
+      "Quick drying enhancement",
+      "Quality inspection"
+    ],
+    "whatsNotIncluded": [
+      "Carpet repair",
+      "Pet urine treatment",
+      "Bleach stain removal"
+    ],
+    "requirements": [
+      "Clear floor access",
+      "Electrical outlets",
+      "Water source access"
+    ],
+    "tags": ["carpet", "cleaning", "deep clean", "stain removal", "professional"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc014",
+    "title": "Interior Design Consultation",
+    "description": "Professional interior design consultation to optimize your rental property's appeal and functionality. Our certified designers provide space planning, furniture selection, color schemes, and styling recommendations tailored to maximize guest satisfaction and booking rates.",
+    "category": "Design Services",
+    "price": 195,
+    "currency": "USD",
+    "duration": "2 hours",
+    "rating": 4.9,
+    "reviews": 124,
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Design districts",
+    "serviceArea": ["Major design markets", "Urban centers", "Luxury areas"],
+    "provider": {
+      "name": "StyleRent Designers",
+      "verified": true,
+      "responseTime": "24 hours",
+      "yearsInBusiness": 8,
+      "totalServices": 2900,
+      "insuranceCovered": false,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Space planning",
+      "Furniture selection",
+      "Color consultation",
+      "Style recommendations",
+      "Budget planning",
+      "Vendor recommendations",
+      "Implementation guidance"
+    ],
+    "availability": "Weekdays 9AM-6PM",
+    "minNotice": "7 days",
+    "cancellationPolicy": "strict",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Initial consultation",
+      "Space assessment",
+      "Design recommendations",
+      "Furniture layout plan",
+      "Color scheme proposal",
+      "Shopping list",
+      "Follow-up consultation"
+    ],
+    "whatsNotIncluded": [
+      "Furniture purchase",
+      "Implementation services",
+      "Contractor coordination"
+    ],
+    "requirements": [
+      "Property access",
+      "Budget information",
+      "Style preferences"
+    ],
+    "tags": ["design", "interior", "consultation", "styling", "professional"],
+    "popular": false,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc015",
+    "title": "Professional Pest Control",
+    "description": "Comprehensive pest prevention and treatment service to protect your rental property from common pests. Our certified technicians use pet-safe, eco-friendly treatments to eliminate and prevent infestations while ensuring guest safety and comfort.",
+    "category": "Maintenance Services",
+    "price": 85,
+    "currency": "USD",
+    "duration": "1-2 hours",
+    "rating": 4.7,
+    "reviews": 201,
+    "image": "https://images.unsplash.com/photo-1584267385494-9fdd9a71ad75?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1584267385494-9fdd9a71ad75?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581548104563-65a7b5765ce6?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Service regions",
+    "serviceArea": ["All serviceable areas", "Urban and suburban", "Rural areas"],
+    "provider": {
+      "name": "EcoPest Solutions",
+      "verified": true,
+      "responseTime": "6 hours",
+      "yearsInBusiness": 16,
+      "totalServices": 14500,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Eco-friendly treatments",
+      "Pet-safe solutions",
+      "Prevention focused",
+      "Quarterly maintenance",
+      "Emergency response",
+      "Guaranteed results",
+      "Digital reporting"
+    ],
+    "availability": "Weekdays 7AM-7PM",
+    "minNotice": "48 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Property inspection",
+      "Treatment application",
+      "Prevention measures",
+      "Follow-up inspection",
+      "Treatment warranty",
+      "Digital service report"
+    ],
+    "whatsNotIncluded": [
+      "Wildlife removal",
+      "Structural repairs",
+      "Extreme infestations"
+    ],
+    "requirements": [
+      "Access to all areas",
+      "Vacant property preferred",
+      "Clear instructions"
+    ],
+    "tags": ["pest control", "prevention", "eco-friendly", "professional", "treatment"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc016",
+    "title": "Key Exchange & Management",
+    "description": "Secure key exchange and management service for seamless guest check-ins. Our reliable service includes key pickup, delivery, and secure storage solutions with 24/7 availability for last-minute arrangements and emergency access situations.",
+    "category": "Guest Services",
+    "price": 45,
+    "currency": "USD",
+    "duration": "30 minutes",
+    "rating": 4.6,
+    "reviews": 167,
+    "image": "https://images.unsplash.com/photo-1558002038-10559076df4d?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1558002038-10559076df4d?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1558618666-fcd25856cd61?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Key service areas",
+    "serviceArea": ["Urban centers", "Airport areas", "Downtown districts"],
+    "provider": {
+      "name": "KeySecure Services",
+      "verified": true,
+      "responseTime": "30 minutes",
+      "yearsInBusiness": 6,
+      "totalServices": 4200,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "24/7 key exchange",
+      "Secure storage",
+      "Emergency access",
+      "Digital tracking",
+      "Multiple location options",
+      "Insurance coverage",
+      "Real-time updates"
+    ],
+    "availability": "24/7 service",
+    "minNotice": "2 hours",
+    "cancellationPolicy": "flexible",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Key pickup/delivery",
+      "Secure storage",
+      "Guest coordination",
+      "Emergency access",
+      "Digital confirmation",
+      "Insurance protection"
+    ],
+    "whatsNotIncluded": [
+      "Lock replacement",
+      "Key duplication",
+      "Smart lock programming"
+    ],
+    "requirements": [
+      "Keys provided in advance",
+      "Guest contact information",
+      "Clear instructions"
+    ],
+    "tags": ["key exchange", "check-in", "secure", "24/7", "convenience"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc017",
+    "title": "Professional Video Tour Production",
+    "description": "Cinematic video tours to showcase your property's best features and create engaging marketing content. Our professional videographers use cinematic techniques, drone footage, and professional editing to create compelling video content that increases booking conversions.",
+    "category": "Marketing Services",
+    "price": 350,
+    "currency": "USD",
+    "duration": "3-4 hours",
+    "rating": 4.9,
+    "reviews": 89,
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Video production hubs",
+    "serviceArea": ["Major production markets", "Urban centers", "Luxury destinations"],
+    "provider": {
+      "name": "CineRent Productions",
+      "verified": true,
+      "responseTime": "48 hours",
+      "yearsInBusiness": 7,
+      "totalServices": 1800,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Cinematic video production",
+      "Drone footage included",
+      "Professional editing",
+      "Multiple format delivery",
+      "Social media clips",
+      "Voiceover options",
+      "Music licensing"
+    ],
+    "availability": "Weekdays 9AM-6PM",
+    "minNotice": "10 days",
+    "cancellationPolicy": "strict",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Professional videography",
+      "Drone footage",
+      "Video editing",
+      "Multiple video formats",
+      "Social media clips",
+      "Music licensing",
+      "3 rounds of revisions"
+    ],
+    "whatsNotIncluded": [
+      "Script writing",
+      "Professional voiceover",
+      "Actor hiring"
+    ],
+    "requirements": [
+      "Property fully staged",
+      "Good lighting conditions",
+      "Access to all areas"
+    ],
+    "tags": ["video", "tour", "cinematic", "drone", "marketing"],
+    "popular": false,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc018",
+    "title": "Restaurant-Quality Kitchen Setup",
+    "description": "Professional kitchen equipment setup and organization for rental properties. Our service includes appliance installation, cookware organization, and essential supply setup to create a functional, restaurant-quality kitchen that impresses guests.",
+    "category": "Setup Services",
+    "price": 125,
+    "currency": "USD",
+    "duration": "2-3 hours",
+    "rating": 4.7,
+    "reviews": 134,
+    "image": "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Setup service areas",
+    "serviceArea": ["Urban kitchens", "Luxury properties", "Vacation rentals"],
+    "provider": {
+      "name": "KitchenPro Setup",
+      "verified": true,
+      "responseTime": "6 hours",
+      "yearsInBusiness": 9,
+      "totalServices": 5100,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Appliance installation",
+      "Cookware organization",
+      "Essential supplies setup",
+      "Safety inspection",
+      "Functionality testing",
+      "Inventory checklist",
+      "Guest instruction guide"
+    ],
+    "availability": "Weekdays 8AM-8PM",
+    "minNotice": "72 hours",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Appliance setup",
+      "Cookware organization",
+      "Essential supplies setup",
+      "Safety inspection",
+      "Functionality testing",
+      "Inventory creation",
+      "Instruction guide"
+    ],
+    "whatsNotIncluded": [
+      "Appliance purchase",
+      "Cookware purchase",
+      "Food supplies"
+    ],
+    "requirements": [
+      "Kitchen equipment on-site",
+      "Clear workspace",
+      "Power and water access"
+    ],
+    "tags": ["kitchen", "setup", "organization", "professional", "appliances"],
+    "popular": false,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc019",
+    "title": "Luxury Bathroom Amenity Setup",
+    "description": "Premium bathroom amenity curation and setup to create a spa-like experience for your guests. Our service includes high-end toiletries, plush towels, and thoughtful touches that elevate the guest experience and generate positive reviews.",
+    "category": "Setup Services",
+    "price": 95,
+    "currency": "USD",
+    "duration": "1 hour",
+    "rating": 4.8,
+    "reviews": 156,
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1582735689256-69e1886c7db4?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Luxury markets",
+    "serviceArea": ["High-end properties", "Luxury rentals", "Premium destinations"],
+    "provider": {
+      "name": "SpaStyle Amenities",
+      "verified": true,
+      "responseTime": "8 hours",
+      "yearsInBusiness": 5,
+      "totalServices": 3200,
+      "insuranceCovered": false,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Premium toiletries",
+      "Luxury towel sets",
+      "Spa-like presentation",
+      "Eco-friendly options",
+      "Custom branding available",
+      "Regular restocking",
+      "Seasonal variations"
+    ],
+    "availability": "Weekdays 9AM-5PM",
+    "minNotice": "5 days",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Amenity curation",
+      "Professional setup",
+      "Quality inspection",
+      "Brand coordination",
+      "Restocking schedule",
+      "Guest feedback system"
+    ],
+    "whatsNotIncluded": [
+      "Amenity products",
+      "Towels and linens",
+      "Custom packaging"
+    ],
+    "requirements": [
+      "Clean bathroom ready",
+      "Storage space available",
+      "Brand preferences"
+    ],
+    "tags": ["bathroom", "amenities", "luxury", "spa", "premium"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc020",
+    "title": "Professional Security System Installation",
+    "description": "Comprehensive security system installation and monitoring setup for rental properties. Our certified technicians install and configure security cameras, alarm systems, and monitoring services with guest privacy compliance and remote management capabilities.",
+    "category": "Technology Services",
+    "price": 245,
+    "currency": "USD",
+    "duration": "3-4 hours",
+    "rating": 4.8,
+    "reviews": 112,
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25856cd61?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25856cd61?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1558002038-10559076df4d?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Security service areas",
+    "serviceArea": ["Urban security markets", "High-value properties", "Vacation rentals"],
+    "provider": {
+      "name": "SecureRent Systems",
+      "verified": true,
+      "responseTime": "4 hours",
+      "yearsInBusiness": 11,
+      "totalServices": 6700,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Professional installation",
+      "Remote monitoring setup",
+      "Guest privacy compliance",
+      "Mobile app configuration",
+      "Backup power options",
+      "Professional monitoring",
+      "Insurance compliance"
+    ],
+    "availability": "Weekdays 8AM-6PM",
+    "minNotice": "7 days",
+    "cancellationPolicy": "strict",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "System installation",
+      "Device configuration",
+      "Mobile app setup",
+      "Guest access setup",
+      "Privacy compliance check",
+      "30-day support"
+    ],
+    "whatsNotIncluded": [
+      "Security equipment",
+      "Monthly monitoring fees",
+      "Extended warranties"
+    ],
+    "requirements": [
+      "Compatible equipment",
+      "WiFi network access",
+      "Power requirements met"
+    ],
+    "tags": ["security", "installation", "monitoring", "professional", "compliance"],
+    "popular": false,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc021",
+    "title": "Professional Wall Painting Service",
+    "description": "Expert interior painting and touch-up services to maintain your property's fresh appearance. Our professional painters use premium paints, precise techniques, and thorough preparation to deliver flawless results that withstand frequent guest turnover.",
+    "category": "Maintenance Services",
+    "price": 175,
+    "currency": "USD",
+    "duration": "4-6 hours",
+    "rating": 4.7,
+    "reviews": 189,
+    "image": "https://images.unsplash.com/photo-1578321268613-0c8d53baf6c9?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1578321268613-0c8d53baf6c9?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Painting service areas",
+    "serviceArea": ["Urban centers", "Metro regions", "Serviceable suburbs"],
+    "provider": {
+      "name": "ProPaint Experts",
+      "verified": true,
+      "responseTime": "24 hours",
+      "yearsInBusiness": 13,
+      "totalServices": 9800,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Premium paint application",
+      "Thorough surface preparation",
+      "Clean work practices",
+      "Touch-up services",
+      "Color consultation",
+      "Warranty on workmanship",
+      "Quick drying solutions"
+    ],
+    "availability": "Weekdays 7AM-7PM",
+    "minNotice": "7 days",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Surface preparation",
+      "Painting service",
+      "Cleanup",
+      "Quality inspection",
+      "Touch-up kit",
+      "Workmanship warranty"
+    ],
+    "whatsNotIncluded": [
+      "Paint materials",
+      "Wall repairs",
+      "Trim replacement"
+    ],
+    "requirements": [
+      "Clear workspace",
+      "Ventilation available",
+      "Paint selection made"
+    ],
+    "tags": ["painting", "interior", "professional", "maintenance", "touch-up"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc022",
+    "title": "Custom Welcome Package Creation",
+    "description": "Personalized welcome package design and assembly to create memorable first impressions for your guests. Our service includes local guide creation, personalized notes, and curated local products that enhance the guest experience and generate positive reviews.",
+    "category": "Guest Services",
+    "price": 65,
+    "currency": "USD",
+    "duration": "1 hour setup",
+    "rating": 4.9,
+    "reviews": 203,
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Custom service areas",
+    "serviceArea": ["All locations", "Custom delivery", "Local focus"],
+    "provider": {
+      "name": "WelcomeExperience Co",
+      "verified": true,
+      "responseTime": "12 hours",
+      "yearsInBusiness": 4,
+      "totalServices": 2800,
+      "insuranceCovered": false,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Personalized design",
+      "Local guide creation",
+      "Product curation",
+      "Brand alignment",
+      "Seasonal variations",
+      "Bulk ordering",
+      "Delivery coordination"
+    ],
+    "availability": "Weekdays 9AM-5PM",
+    "minNotice": "10 days",
+    "cancellationPolicy": "flexible",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Welcome package design",
+      "Local guide creation",
+      "Product selection",
+      "Assembly service",
+      "Quality check",
+      "Delivery setup"
+    ],
+    "whatsNotIncluded": [
+      "Product costs",
+      "Delivery fees",
+      "Custom printing"
+    ],
+    "requirements": [
+      "Property information",
+      "Local knowledge",
+      "Brand guidelines"
+    ],
+    "tags": ["welcome package", "guest experience", "personalized", "local", "premium"],
+    "popular": true,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc023",
+    "title": "Professional Floor Maintenance",
+    "description": "Expert floor care and maintenance for all types of flooring including hardwood, tile, and laminate. Our service includes deep cleaning, polishing, sealing, and protective treatments to maintain your floors' beauty and durability through frequent guest use.",
+    "category": "Maintenance Services",
+    "price": 165,
+    "currency": "USD",
+    "duration": "3-5 hours",
+    "rating": 4.7,
+    "reviews": 145,
+    "image": "https://images.unsplash.com/photo-1581548104563-65a7b5765ce6?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1581548104563-65a7b5765ce6?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1583413230540-68d847c3c0da?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Floor service areas",
+    "serviceArea": ["Urban centers", "Metro regions", "Serviceable areas"],
+    "provider": {
+      "name": "FloorCare Specialists",
+      "verified": true,
+      "responseTime": "8 hours",
+      "yearsInBusiness": 10,
+      "totalServices": 7200,
+      "insuranceCovered": true,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Multi-surface expertise",
+      "Deep cleaning technology",
+      "Protective sealants",
+      "Scratch repair",
+      "Grout cleaning",
+      "Quick drying solutions",
+      "Eco-friendly products"
+    ],
+    "availability": "Weekdays 8AM-6PM",
+    "minNotice": "5 days",
+    "cancellationPolicy": "moderate",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Floor assessment",
+      "Deep cleaning",
+      "Surface treatment",
+      "Protective application",
+      "Quality inspection",
+      "Maintenance recommendations"
+    ],
+    "whatsNotIncluded": [
+      "Floor repairs",
+      "Replacement materials",
+      "Structural work"
+    ],
+    "requirements": [
+      "Clear floor access",
+      "Adequate drying time",
+      "Specific product preferences"
+    ],
+    "tags": ["floor", "maintenance", "cleaning", "professional", "protective"],
+    "popular": false,
+    "featured": false,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  },
+  {
+    "_id": "svc024",
+    "title": "Revenue Management & Pricing Optimization",
+    "description": "Data-driven revenue management and dynamic pricing optimization to maximize your rental income. Our advanced algorithms analyze market trends, competitor pricing, and demand patterns to optimize your rates and increase occupancy throughout the year.",
+    "category": "Management Services",
+    "price": 295,
+    "currency": "USD",
+    "duration": "Monthly service",
+    "rating": 4.9,
+    "reviews": 178,
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&w=800"
+    ],
+    "location": "Online service",
+    "serviceArea": ["All markets", "Data-driven optimization", "Remote service"],
+    "provider": {
+      "name": "RevenueMax Pro",
+      "verified": true,
+      "responseTime": "2 hours",
+      "yearsInBusiness": 6,
+      "totalServices": 4500,
+      "insuranceCovered": false,
+      "backgroundChecked": true
+    },
+    "features": [
+      "Dynamic pricing algorithms",
+      "Market trend analysis",
+      "Competitor monitoring",
+      "Demand forecasting",
+      "Performance reporting",
+      "Custom pricing rules",
+      "Multi-platform optimization"
+    ],
+    "availability": "24/7 monitoring",
+    "minNotice": "Immediate setup",
+    "cancellationPolicy": "strict",
+    "serviceGuarantee": true,
+    "whatsIncluded": [
+      "Pricing strategy development",
+      "Daily rate optimization",
+      "Market analysis",
+      "Performance reporting",
+      "Strategy adjustments",
+      "Multi-platform management"
+    ],
+    "whatsNotIncluded": [
+      "Listing management",
+      "Guest communication",
+      "Booking coordination"
+    ],
+    "requirements": [
+      "Platform access",
+      "Historical data",
+      "Performance goals"
+    ],
+    "tags": ["revenue", "pricing", "optimization", "data-driven", "management"],
+    "popular": true,
+    "featured": true,
+    "createdAt": "2024-09-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z"
+  }
+]

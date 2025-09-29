@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "exp001",
+    "title": "Traditional Thai Cooking Class in Bangkok",
+    "description": "Immerse yourself in the vibrant flavors of Thailand with our authentic cooking experience. Learn to prepare classic dishes like Pad Thai, Green Curry, and Tom Yum Soup using traditional techniques and fresh local ingredients in a beautiful traditional Thai house setting.",
+    "category": "Cooking Classes",
+    "price": 65,
+    "currency": "USD",
+    "duration": "3 hours",
+    "maxGuests": 8,
+    "rating": 4.9,
+    "reviews": 234,
+    "images": [
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Bangkok",
+      "country": "Thailand",
+      "address": "123 Sukhumvit Road, Bangkok 10110",
+      "coordinates": {
+        "lat": 13.7563,
+        "lng": 100.5018
+      }
+    },
+    "host": {
+      "id": "host001",
+      "name": "Somsak",
+      "avatar": "https://images.unsplash.com/photo-1583391737656-892691d42549?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-03-15T00:00:00.000Z",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Thai"],
+      "bio": "Professional chef with 15 years of experience specializing in traditional Thai cuisine. Passionate about sharing my culinary heritage with travelers from around the world."
+    },
+    "includes": ["All ingredients", "Recipe book", "Lunch", "Certificate of completion", "Welcome drink", "Market tour"],
+    "difficulty": "Beginner",
+    "languages": ["English", "Thai"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "timeSlots": ["09:00", "14:00", "17:00"]
+    },
+    "highlights": [
+      "Hands-on cooking experience",
+      "Local market visit",
+      "Small group size",
+      "Vegetarian options available",
+      "Take-home recipes"
+    ],
+    "requirements": {
+      "ageRestriction": "12+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable clothes", "Camera"]
+    },
+    "cancellationPolicy": "flexible",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "2 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 12500,
+      "bookings": 890,
+      "wishlists": 345
+    },
+    "reviewsPreview": [
+      {
+        "user": "Sarah M.",
+        "rating": 5,
+        "comment": "Absolutely amazing experience! Somsak is a wonderful teacher and the food was incredible.",
+        "date": "2024-08-15"
+      },
+      {
+        "user": "James L.",
+        "rating": 5,
+        "comment": "Best cooking class I've ever taken. The market tour was a fantastic addition.",
+        "date": "2024-08-10"
+      }
+    ],
+    "createdAt": "2024-01-15T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["cooking", "thai food", "cultural experience", "food tour", "bangkok", "authentic"],
+    "similarExperiences": ["exp009", "exp004", "exp017"]
+  },
+  {
+    "id": "exp002",
+    "title": "Tokyo Street Food Tour - Hidden Gems & Local Favorites",
+    "description": "Discover Tokyo's incredible street food scene with a local guide who knows all the hidden spots. Taste authentic Japanese street food including takoyaki, yakitori, taiyaki, and matcha desserts while learning about the culture and history behind each dish.",
+    "category": "Food Tours",
+    "price": 45,
+    "currency": "USD",
+    "duration": "2.5 hours",
+    "maxGuests": 6,
+    "rating": 4.8,
+    "reviews": 189,
+    "images": [
+      "https://images.unsplash.com/photo-1549619856-ac562a3ed1a3?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1549619856-ac562a3ed1a3?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1549619856-ac562a3ed1a3?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "address": "Meet at Shibuya Crossing, Tokyo",
+      "coordinates": {
+        "lat": 35.6595,
+        "lng": 139.7004
+      }
+    },
+    "host": {
+      "id": "host002",
+      "name": "Yuki",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-06-20T00:00:00.000Z",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English", "Japanese", "Spanish"],
+      "bio": "Tokyo native and food enthusiast with a passion for sharing the hidden culinary gems of my city. Certified tour guide with 5 years of experience."
+    },
+    "includes": ["8+ food samples", "Local guide", "Cultural insights", "Drinks", "Food map", "Restaurant recommendations"],
+    "difficulty": "Easy",
+    "languages": ["English", "Japanese"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["11:00", "15:00", "18:00"]
+    },
+    "highlights": [
+      "Visit 5+ local food spots",
+      "Try authentic street food",
+      "Small group experience",
+      "Vegetarian options",
+      "Local insights"
+    ],
+    "requirements": {
+      "ageRestriction": "8+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable shoes", "Camera", "Appetite"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "6 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 9800,
+      "bookings": 650,
+      "wishlists": 278
+    },
+    "reviewsPreview": [
+      {
+        "user": "Michael T.",
+        "rating": 5,
+        "comment": "Yuki showed us places we would never have found on our own. Amazing food and great stories!",
+        "date": "2024-08-20"
+      },
+      {
+        "user": "Lisa K.",
+        "rating": 4,
+        "comment": "Wonderful tour with delicious food. Yuki is very knowledgeable and friendly.",
+        "date": "2024-08-12"
+      }
+    ],
+    "createdAt": "2024-02-10T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["street food", "tokyo", "food tour", "japanese cuisine", "cultural experience", "local guide"],
+    "similarExperiences": ["exp010", "exp015", "exp027"]
+  },
+  {
+    "id": "exp003",
+    "title": "Bali Waterfall Adventure - Jungle Trekking & Natural Pools",
+    "description": "Embark on an unforgettable jungle adventure to discover Bali's most stunning hidden waterfalls. Hike through lush tropical forests, swim in natural pools, and experience the raw beauty of Bali's landscape with an experienced local guide.",
+    "category": "Adventure Tours",
+    "price": 35,
+    "currency": "USD",
+    "duration": "4 hours",
+    "maxGuests": 10,
+    "rating": 4.7,
+    "reviews": 156,
+    "images": [
+      "https://images.unsplash.com/photo-1574362849222-d9c92b5504c9?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1574362849222-d9c92b5504c9?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1574362849222-d9c92b5504c9?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Ubud",
+      "country": "Bali, Indonesia",
+      "address": "Meet at Ubud Palace, Bali",
+      "coordinates": {
+        "lat": -8.5193,
+        "lng": 115.2633
+      }
+    },
+    "host": {
+      "id": "host003",
+      "name": "Made",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2017-11-05T00:00:00.000Z",
+      "responseRate": 95,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "Indonesian", "Balinese"],
+      "bio": "Born and raised in Bali, I've been exploring these jungles since I was a child. Certified hiking guide with 8 years of experience sharing the natural wonders of my island."
+    },
+    "includes": ["Professional guide", "Bottled water", "Local snacks", "Round-trip transportation", "Safety equipment", "First aid kit"],
+    "difficulty": "Moderate",
+    "languages": ["English", "Indonesian"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "timeSlots": ["08:00", "13:00"]
+    },
+    "highlights": [
+      "Visit 3 different waterfalls",
+      "Swim in natural pools",
+      "Jungle trekking",
+      "Local guide insights",
+      "Small group experience"
+    ],
+    "requirements": {
+      "ageRestriction": "12+",
+      "physicalLevel": "Moderate",
+      "whatToBring": ["Swimwear", "Towel", "Hiking shoes", "Change of clothes", "Waterproof camera"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "24 hours",
+      "preparationTime": "2 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 11200,
+      "bookings": 720,
+      "wishlists": 412
+    },
+    "reviewsPreview": [
+      {
+        "user": "David R.",
+        "rating": 5,
+        "comment": "Absolutely breathtaking! Made was an excellent guide and the waterfalls were magical.",
+        "date": "2024-08-18"
+      },
+      {
+        "user": "Emma S.",
+        "rating": 4,
+        "comment": "Beautiful experience, but the hike was more challenging than expected. Worth it though!",
+        "date": "2024-08-05"
+      }
+    ],
+    "createdAt": "2024-01-20T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["waterfalls", "hiking", "adventure", "nature", "bali", "jungle trekking"],
+    "similarExperiences": ["exp011", "exp019", "exp021"]
+  },
+  {
+    "id": "exp004",
+    "title": "Parisian Pastry & Macaron Making Class",
+    "description": "Learn the art of French pastry making in a charming Parisian kitchen. Master the techniques behind perfect macarons, croissants, and eclairs with guidance from a professional French pastry chef.",
+    "category": "Cooking Classes",
+    "price": 85,
+    "currency": "EUR",
+    "duration": "4 hours",
+    "maxGuests": 6,
+    "rating": 4.9,
+    "reviews": 167,
+    "images": [
+      "https://images.unsplash.com/photo-1568259540490-2d5c4b1c2b8d?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1568259540490-2d5c4b1c2b8d?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1568259540490-2d5c4b1c2b8d?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "address": "45 Rue du Faubourg Saint-Honoré, 75008 Paris",
+      "coordinates": {
+        "lat": 48.8722,
+        "lng": 2.3180
+      }
+    },
+    "host": {
+      "id": "host004",
+      "name": "Pierre",
+      "avatar": "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-09-12T00:00:00.000Z",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "French", "Spanish"],
+      "bio": "Award-winning pastry chef with 12 years of experience in Michelin-starred restaurants. Passionate about teaching the secrets of French pastry."
+    },
+    "includes": ["All ingredients", "Professional equipment", "Recipe booklet", "Take-home pastries", "Tea and coffee", "Apron"],
+    "difficulty": "Intermediate",
+    "languages": ["English", "French"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Thursday", "Saturday"],
+      "timeSlots": ["09:30", "14:30"]
+    },
+    "highlights": [
+      "Learn from professional chef",
+      "Small class size",
+      "Hands-on experience",
+      "Traditional French techniques",
+      "Beautiful Parisian location"
+    ],
+    "requirements": {
+      "ageRestriction": "14+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable shoes", "Container for pastries"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "12 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 8900,
+      "bookings": 540,
+      "wishlists": 289
+    },
+    "reviewsPreview": [
+      {
+        "user": "Sophie L.",
+        "rating": 5,
+        "comment": "Pierre is a master! The macarons were perfect and the class was so much fun.",
+        "date": "2024-08-22"
+      },
+      {
+        "user": "Thomas B.",
+        "rating": 5,
+        "comment": "Incredible experience! Worth every euro. The croissants were divine.",
+        "date": "2024-08-15"
+      }
+    ],
+    "createdAt": "2024-02-15T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["pastry", "french cuisine", "cooking class", "macarons", "paris", "baking"],
+    "similarExperiences": ["exp001", "exp012", "exp023"]
+  },
+  {
+    "id": "exp005",
+    "title": "New York City Architecture Walking Tour",
+    "description": "Explore the iconic architecture of Manhattan with an expert guide. Discover the stories behind famous skyscrapers, Art Deco masterpieces, and hidden architectural gems that define New York City's skyline.",
+    "category": "Walking Tours",
+    "price": 40,
+    "currency": "USD",
+    "duration": "3 hours",
+    "maxGuests": 12,
+    "rating": 4.7,
+    "reviews": 203,
+    "images": [
+      "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "address": "Meet at Grand Central Terminal, NYC",
+      "coordinates": {
+        "lat": 40.7527,
+        "lng": -73.9772
+      }
+    },
+    "host": {
+      "id": "host005",
+      "name": "Robert",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-03-22T00:00:00.000Z",
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "Spanish"],
+      "bio": "Architectural historian with 8 years of experience leading tours in NYC. Passionate about urban design and the stories behind famous buildings."
+    },
+    "includes": ["Expert guide", "Architectural guidebook", "Historic photos", "Route map"],
+    "difficulty": "Easy",
+    "languages": ["English"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Wednesday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["10:00", "14:00"]
+    },
+    "highlights": [
+      "See iconic NYC landmarks",
+      "Expert architectural insights",
+      "Small group size",
+      "Historic context",
+      "Great photo opportunities"
+    ],
+    "requirements": {
+      "ageRestriction": "10+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable shoes", "Camera", "Water bottle"]
+    },
+    "cancellationPolicy": "flexible",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "4 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 7600,
+      "bookings": 480,
+      "wishlists": 195
+    },
+    "reviewsPreview": [
+      {
+        "user": "Jennifer K.",
+        "rating": 5,
+        "comment": "Robert's knowledge is incredible! Saw NYC in a completely new way.",
+        "date": "2024-08-25"
+      },
+      {
+        "user": "Mark T.",
+        "rating": 4,
+        "comment": "Fascinating tour with great stories about the buildings we see every day.",
+        "date": "2024-08-18"
+      }
+    ],
+    "createdAt": "2024-01-25T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["architecture", "walking tour", "nyc", "history", "skyscrapers", "urban exploration"],
+    "similarExperiences": ["exp016", "exp022", "exp008"]
+  },
+  {
+    "id": "exp006",
+    "title": "Amsterdam Canal Cruise & Cheese Tasting",
+    "description": "Experience Amsterdam from its famous canals while sampling authentic Dutch cheeses. Cruise through historic waterways in a classic boat while learning about Dutch cheese-making traditions.",
+    "category": "Food Tours",
+    "price": 55,
+    "currency": "EUR",
+    "duration": "2 hours",
+    "maxGuests": 8,
+    "rating": 4.8,
+    "reviews": 178,
+    "images": [
+      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "address": "Prins Hendrikkade 25, 1012 TM Amsterdam",
+      "coordinates": {
+        "lat": 52.3731,
+        "lng": 4.8929
+      }
+    },
+    "host": {
+      "id": "host006",
+      "name": "Anna",
+      "avatar": "https://images.unsplash.com/photo-1534751516642-a1af1ef26a56?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2020-04-18T00:00:00.000Z",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Dutch", "German"],
+      "bio": "Amsterdam native and cheese enthusiast with a background in food tourism. Certified tour guide specializing in Dutch culinary traditions."
+    },
+    "includes": ["Canal cruise", "6 cheese varieties", "Wine pairing", "Local guide", "Cheese information card"],
+    "difficulty": "Easy",
+    "languages": ["English", "Dutch"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["11:00", "14:00", "16:00", "18:00"]
+    },
+    "highlights": [
+      "Scenic canal cruise",
+      "Premium Dutch cheeses",
+      "Wine pairing",
+      "Small group experience",
+      "Local insights"
+    ],
+    "requirements": {
+      "ageRestriction": "18+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Camera", "Weather-appropriate clothing"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "8 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 10200,
+      "bookings": 620,
+      "wishlists": 324
+    },
+    "reviewsPreview": [
+      {
+        "user": "Laura M.",
+        "rating": 5,
+        "comment": "Perfect combination of sightseeing and food! The cheeses were amazing.",
+        "date": "2024-08-20"
+      },
+      {
+        "user": "Daniel R.",
+        "rating": 5,
+        "comment": "Anna's knowledge of both Amsterdam and cheese made this experience exceptional.",
+        "date": "2024-08-12"
+      }
+    ],
+    "createdAt": "2024-03-05T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["canal cruise", "cheese", "food tour", "amsterdam", "dutch cuisine", "sightseeing"],
+    "similarExperiences": ["exp002", "exp014", "exp020"]
+  },
+  {
+    "id": "exp007",
+    "title": "Rome Gladiator School & Ancient History Experience",
+    "description": "Step back in time to experience life as a Roman gladiator. Learn ancient combat techniques, handle replica weapons, and discover the fascinating history of gladiatorial games in an authentic training setting.",
+    "category": "Cultural Experiences",
+    "price": 75,
+    "currency": "EUR",
+    "duration": "2.5 hours",
+    "maxGuests": 15,
+    "rating": 4.6,
+    "reviews": 145,
+    "images": [
+      "https://images.unsplash.com/photo-1552832230-c0197dd311b5?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1552832230-c0197dd311b5?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1552832230-c0197dd311b5?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Rome",
+      "country": "Italy",
+      "address": "Via Appia Antica 18, 00179 Roma RM",
+      "coordinates": {
+        "lat": 41.8556,
+        "lng": 12.5242
+      }
+    },
+    "host": {
+      "id": "host007",
+      "name": "Marco",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": false,
+      "joinedDate": "2021-07-30T00:00:00.000Z",
+      "responseRate": 94,
+      "responseTime": "within 4 hours",
+      "languages": ["English", "Italian"],
+      "bio": "Historical reenactor and ancient history enthusiast with 6 years of experience in Roman military history and gladiator training techniques."
+    },
+    "includes": ["Gladiator training", "Replica weapons", "Roman costume", "Historical guide", "Certificate of completion", "Photos"],
+    "difficulty": "Moderate",
+    "languages": ["English", "Italian"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Wednesday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["10:00", "13:00", "16:00"]
+    },
+    "highlights": [
+      "Authentic gladiator training",
+      "Historical reenactment",
+      "Photo opportunities",
+      "Family-friendly",
+      "Educational experience"
+    ],
+    "requirements": {
+      "ageRestriction": "8+",
+      "physicalLevel": "Moderate",
+      "whatToBring": ["Comfortable clothes", "Water bottle", "Camera"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "24 hours",
+      "preparationTime": "2 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 6800,
+      "bookings": 390,
+      "wishlists": 167
+    },
+    "reviewsPreview": [
+      {
+        "user": "Chris P.",
+        "rating": 5,
+        "comment": "Incredible experience! Marco is passionate and knowledgeable. Great for families.",
+        "date": "2024-08-19"
+      },
+      {
+        "user": "Maria S.",
+        "rating": 4,
+        "comment": "Fun and educational, though quite physical. Kids loved it!",
+        "date": "2024-08-11"
+      }
+    ],
+    "createdAt": "2024-02-28T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["gladiator", "roman history", "cultural experience", "rome", "ancient history", "family activity"],
+    "similarExperiences": ["exp018", "exp024", "exp007"]
+  },
+  {
+    "id": "exp008",
+    "title": "Kyoto Tea Ceremony & Zen Garden Experience",
+    "description": "Immerse yourself in Japanese culture with an authentic tea ceremony in a traditional Kyoto tea house. Learn the art of matcha preparation and meditation in serene Zen gardens.",
+    "category": "Cultural Experiences",
+    "price": 60,
+    "currency": "USD",
+    "duration": "2 hours",
+    "maxGuests": 4,
+    "rating": 4.9,
+    "reviews": 198,
+    "images": [
+      "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Kyoto",
+      "country": "Japan",
+      "address": "Gion District, Kyoto 605-0074",
+      "coordinates": {
+        "lat": 35.0035,
+        "lng": 135.7727
+      }
+    },
+    "host": {
+      "id": "host008",
+      "name": "Akiko",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-11-10T00:00:00.000Z",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English", "Japanese"],
+      "bio": "Third-generation tea ceremony master with 15 years of teaching experience. Dedicated to preserving and sharing traditional Japanese tea culture."
+    },
+    "includes": ["Traditional tea ceremony", "Matcha preparation lesson", "Zen garden visit", "Traditional sweets", "Cultural explanation"],
+    "difficulty": "Easy",
+    "languages": ["English", "Japanese"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Thursday", "Saturday", "Sunday"],
+      "timeSlots": ["09:00", "11:00", "14:00", "16:00"]
+    },
+    "highlights": [
+      "Authentic tea ceremony",
+      "Traditional tea house",
+      "Zen garden meditation",
+      "Cultural immersion",
+      "Small intimate groups"
+    ],
+    "requirements": {
+      "ageRestriction": "12+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Socks", "Respectful attitude"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "48 hours",
+      "preparationTime": "3 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 9200,
+      "bookings": 580,
+      "wishlists": 345
+    },
+    "reviewsPreview": [
+      {
+        "user": "Emily W.",
+        "rating": 5,
+        "comment": "Truly magical experience. Akiko's grace and knowledge were inspiring.",
+        "date": "2024-08-24"
+      },
+      {
+        "user": "Kenji T.",
+        "rating": 5,
+        "comment": "The most authentic tea ceremony experience I've had outside of formal training.",
+        "date": "2024-08-16"
+      }
+    ],
+    "createdAt": "2024-01-30T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["tea ceremony", "zen", "japanese culture", "kyoto", "meditation", "cultural immersion"],
+    "similarExperiences": ["exp002", "exp015", "exp026"]
+  },
+  {
+    "id": "exp009",
+    "title": "Barcelona Paella Cooking Class with Market Visit",
+    "description": "Learn to make authentic Spanish paella from scratch in a professional Barcelona kitchen. Start with a visit to La Boqueria market to select fresh ingredients before mastering this iconic Spanish dish.",
+    "category": "Cooking Classes",
+    "price": 70,
+    "currency": "EUR",
+    "duration": "3.5 hours",
+    "maxGuests": 8,
+    "rating": 4.8,
+    "reviews": 176,
+    "images": [
+      "https://images.unsplash.com/photo-1569050468518-0087e5cc63c0?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1569050468518-0087e5cc63c0?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1569050468518-0087e5cc63c0?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Barcelona",
+      "country": "Spain",
+      "address": "Rambla 91, 08002 Barcelona",
+      "coordinates": {
+        "lat": 41.3825,
+        "lng": 2.1769
+      }
+    },
+    "host": {
+      "id": "host009",
+      "name": "Carlos",
+      "avatar": "https://images.unsplash.com/photo-1583391737656-892691d42549?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-05-15T00:00:00.000Z",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish", "Catalan"],
+      "bio": "Barcelona native and professional chef specializing in traditional Catalan and Spanish cuisine. Passionate about sharing authentic cooking techniques."
+    },
+    "includes": ["Market tour", "All ingredients", "Professional instruction", "Recipe booklet", "Lunch with wine", "Apron"],
+    "difficulty": "Beginner",
+    "languages": ["English", "Spanish"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "timeSlots": ["10:00", "16:00"]
+    },
+    "highlights": [
+      "La Boqueria market visit",
+      "Authentic paella recipe",
+      "Wine pairing",
+      "Small group size",
+      "Hands-on cooking"
+    ],
+    "requirements": {
+      "ageRestriction": "16+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable shoes", "Appetite"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "12 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 8400,
+      "bookings": 520,
+      "wishlists": 278
+    },
+    "reviewsPreview": [
+      {
+        "user": "Olivia R.",
+        "rating": 5,
+        "comment": "Carlos is an amazing teacher! The paella was the best we had in Spain.",
+        "date": "2024-08-23"
+      },
+      {
+        "user": "Paul M.",
+        "rating": 4,
+        "comment": "Great fun and delicious food. The market tour was a highlight.",
+        "date": "2024-08-14"
+      }
+    ],
+    "createdAt": "2024-03-10T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["paella", "cooking class", "spanish cuisine", "barcelona", "market tour", "food experience"],
+    "similarExperiences": ["exp001", "exp004", "exp012"]
+  },
+  {
+    "id": "exp010",
+    "title": "Iceland Northern Lights Photography Tour",
+    "description": "Chase the magical Aurora Borealis across Iceland's dramatic landscapes with a professional photographer guide. Learn night photography techniques while hunting for the best Northern Lights viewing spots.",
+    "category": "Adventure Tours",
+    "price": 120,
+    "currency": "USD",
+    "duration": "5 hours",
+    "maxGuests": 6,
+    "rating": 4.7,
+    "reviews": 134,
+    "images": [
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Reykjavik",
+      "country": "Iceland",
+      "address": "Pickup from Reykjavik hotels",
+      "coordinates": {
+        "lat": 64.1265,
+        "lng": -21.8174
+      }
+    },
+    "host": {
+      "id": "host010",
+      "name": "Erik",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-08-20T00:00:00.000Z",
+      "responseRate": 95,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "Icelandic"],
+      "bio": "Professional landscape photographer and Northern Lights expert with 8 years of experience. Certified tour guide passionate about Iceland's natural wonders."
+    },
+    "includes": ["Professional guide", "Transportation", "Tripod rental", "Photography instruction", "Hot chocolate", "Aurora forecast monitoring"],
+    "difficulty": "Easy",
+    "languages": ["English"],
+    "schedule": {
+      "daysAvailable": ["September", "October", "November", "December", "January", "February", "March"],
+      "timeSlots": ["20:00", "21:00"]
+    },
+    "highlights": [
+      "Northern Lights hunting",
+      "Photography lessons",
+      "Small group experience",
+      "Expert local guide",
+      "Flexible itinerary"
+    ],
+    "requirements": {
+      "ageRestriction": "10+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Warm clothing", "Camera", "Extra batteries"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "48 hours",
+      "preparationTime": "3 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 11500,
+      "bookings": 420,
+      "wishlists": 512
+    },
+    "reviewsPreview": [
+      {
+        "user": "Natalie K.",
+        "rating": 5,
+        "comment": "Absolutely magical! Erik found us the perfect spot and helped me take amazing photos.",
+        "date": "2024-03-15"
+      },
+      {
+        "user": "Brian L.",
+        "rating": 4,
+        "comment": "Incredible experience, though the lights were faint. Erik's knowledge made it worthwhile.",
+        "date": "2024-02-28"
+      }
+    ],
+    "createdAt": "2024-08-01T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["northern lights", "photography", "iceland", "aurora", "adventure", "night tour"],
+    "similarExperiences": ["exp003", "exp019", "exp024"]
+  },
+  {
+    "id": "exp011",
+    "title": "Marrakech Souk Shopping & Moroccan Cooking Experience",
+    "description": "Navigate the vibrant souks of Marrakech with a local guide before learning to cook traditional Moroccan dishes in a riad courtyard. Experience the colors, scents, and flavors of authentic Moroccan culture.",
+    "category": "Cooking Classes",
+    "price": 55,
+    "currency": "USD",
+    "duration": "4 hours",
+    "maxGuests": 6,
+    "rating": 4.8,
+    "reviews": 162,
+    "images": [
+      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Marrakech",
+      "country": "Morocco",
+      "address": "Medina, Marrakech 40000",
+      "coordinates": {
+        "lat": 31.6295,
+        "lng": -7.9811
+      }
+    },
+    "host": {
+      "id": "host011",
+      "name": "Fatima",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-02-14T00:00:00.000Z",
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "French", "Arabic"],
+      "bio": "Marrakech native and cooking instructor specializing in traditional Moroccan cuisine. Passionate about sharing family recipes and cooking techniques."
+    },
+    "includes": ["Souk tour", "All ingredients", "Cooking instruction", "Traditional lunch", "Mint tea", "Recipe cards"],
+    "difficulty": "Beginner",
+    "languages": ["English", "French"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday"],
+      "timeSlots": ["09:00", "15:00"]
+    },
+    "highlights": [
+      "Authentic souk experience",
+      "Traditional riad setting",
+      "Hands-on cooking",
+      "Local market insights",
+      "Moroccan hospitality"
+    ],
+    "requirements": {
+      "ageRestriction": "12+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable shoes", "Sun protection"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "12 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 7800,
+      "bookings": 480,
+      "wishlists": 234
+    },
+    "reviewsPreview": [
+      {
+        "user": "Sophie M.",
+        "rating": 5,
+        "comment": "Fatima made us feel like family! The tagine was incredible.",
+        "date": "2024-08-21"
+      },
+      {
+        "user": "Ahmed B.",
+        "rating": 5,
+        "comment": "Best cooking class in Marrakech! The souk tour was authentic and educational.",
+        "date": "2024-08-13"
+      }
+    ],
+    "createdAt": "2024-02-20T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["moroccan cuisine", "cooking class", "souk", "marrakech", "cultural experience", "market tour"],
+    "similarExperiences": ["exp001", "exp009", "exp017"]
+  },
+  {
+    "id": "exp012",
+    "title": "Venice Gondola Making Workshop & Canal Tour",
+    "description": "Discover the ancient art of Venetian gondola making with master craftsmen before experiencing a private gondola ride through Venice's iconic canals. Learn about this unique tradition dating back centuries.",
+    "category": "Cultural Experiences",
+    "price": 90,
+    "currency": "EUR",
+    "duration": "3 hours",
+    "maxGuests": 4,
+    "rating": 4.9,
+    "reviews": 123,
+    "images": [
+      "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Venice",
+      "country": "Italy",
+      "address": "Dorsoduro 1053, 30123 Venezia VE",
+      "coordinates": {
+        "lat": 45.4312,
+        "lng": 12.3283
+      }
+    },
+    "host": {
+      "id": "host012",
+      "name": "Giovanni",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2017-12-08T00:00:00.000Z",
+      "responseRate": 92,
+      "responseTime": "within 4 hours",
+      "languages": ["English", "Italian"],
+      "bio": "Fourth-generation gondola maker from a family that has been crafting Venetian gondolas for over 100 years. Passionate about preserving this dying art."
+    },
+    "includes": ["Gondola workshop", "Private gondola ride", "Craftsman demonstration", "Historical explanation", "Traditional snack"],
+    "difficulty": "Easy",
+    "languages": ["English", "Italian"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Thursday", "Saturday"],
+      "timeSlots": ["10:00", "14:00"]
+    },
+    "highlights": [
+      "Meet master craftsmen",
+      "Hands-on workshop",
+      "Private gondola ride",
+      "Unique Venetian experience",
+      "Small group size"
+    ],
+    "requirements": {
+      "ageRestriction": "10+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Camera", "Comfortable shoes"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "72 hours",
+      "preparationTime": "5 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 6500,
+      "bookings": 340,
+      "wishlists": 189
+    },
+    "reviewsPreview": [
+      {
+        "user": "Isabella R.",
+        "rating": 5,
+        "comment": "Unforgettable experience! Giovanni's passion for gondolas is contagious.",
+        "date": "2024-08-19"
+      },
+      {
+        "user": "Marco V.",
+        "rating": 5,
+        "comment": "The most authentic Venetian experience beyond the tourist crowds.",
+        "date": "2024-08-11"
+      }
+    ],
+    "createdAt": "2024-03-01T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["gondola", "venice", "crafts", "cultural experience", "workshop", "canal tour"],
+    "similarExperiences": ["exp007", "exp018", "exp025"]
+  },
+  {
+    "id": "exp013",
+    "title": "Lisbon Fado Music & Traditional Dinner Experience",
+    "description": "Immerse yourself in Portugal's soulful Fado music tradition during an intimate dinner in a historic Lisbon neighborhood. Enjoy authentic Portuguese cuisine while listening to live Fado performances.",
+    "category": "Cultural Experiences",
+    "price": 65,
+    "currency": "EUR",
+    "duration": "3 hours",
+    "maxGuests": 12,
+    "rating": 4.7,
+    "reviews": 145,
+    "images": [
+      "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Lisbon",
+      "country": "Portugal",
+      "address": "Alfama District, 1100-585 Lisboa",
+      "coordinates": {
+        "lat": 38.7109,
+        "lng": -9.1306
+      }
+    },
+    "host": {
+      "id": "host013",
+      "name": "Isabel",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2020-01-25T00:00:00.000Z",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Portuguese", "Spanish"],
+      "bio": "Lisbon native and Fado enthusiast with deep connections to the local music scene. Passionate about sharing authentic Portuguese cultural experiences."
+    },
+    "includes": ["Traditional dinner", "Live Fado performance", "Wine pairing", "Cultural explanation", "Historic venue"],
+    "difficulty": "Easy",
+    "languages": ["English", "Portuguese"],
+    "schedule": {
+      "daysAvailable": ["Wednesday", "Thursday", "Friday", "Saturday"],
+      "timeSlots": ["19:00", "20:30"]
+    },
+    "highlights": [
+      "Authentic Fado music",
+      "Traditional Portuguese dinner",
+      "Historic Alfama district",
+      "Wine pairing",
+      "Cultural immersion"
+    ],
+    "requirements": {
+      "ageRestriction": "16+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Casual elegant attire"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "24 hours",
+      "preparationTime": "2 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 7200,
+      "bookings": 460,
+      "wishlists": 223
+    },
+    "reviewsPreview": [
+      {
+        "user": "Carlos M.",
+        "rating": 5,
+        "comment": "Magical evening! The Fado singers gave me goosebumps. Food was excellent.",
+        "date": "2024-08-22"
+      },
+      {
+        "user": "Elena P.",
+        "rating": 4,
+        "comment": "Beautiful experience, though the venue was a bit crowded.",
+        "date": "2024-08-14"
+      }
+    ],
+    "createdAt": "2024-02-05T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["fado", "portuguese music", "dinner experience", "lisbon", "cultural immersion", "live music"],
+    "similarExperiences": ["exp008", "exp020", "exp026"]
+  },
+  {
+    "id": "exp014",
+    "title": "Swiss Alps Cheese Making in Traditional Chalet",
+    "description": "Learn the art of traditional Swiss cheese making in an authentic mountain chalet. Experience the entire process from fresh milk to finished cheese while enjoying breathtaking Alpine views.",
+    "category": "Cooking Classes",
+    "price": 80,
+    "currency": "CHF",
+    "duration": "4 hours",
+    "maxGuests": 6,
+    "rating": 4.8,
+    "reviews": 98,
+    "images": [
+      "https://images.unsplash.com/photo-1566476427720-78fa67cd3c43?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1566476427720-78fa67cd3c43?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1566476427720-78fa67cd3c43?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Interlaken",
+      "country": "Switzerland",
+      "address": "Grindelwald, 3818 Switzerland",
+      "coordinates": {
+        "lat": 46.6242,
+        "lng": 8.0339
+      }
+    },
+    "host": {
+      "id": "host014",
+      "name": "Hans",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-06-12T00:00:00.000Z",
+      "responseRate": 94,
+      "responseTime": "within 4 hours",
+      "languages": ["English", "German", "French"],
+      "bio": "Third-generation Swiss cheesemaker with 20 years of experience. Our family has been making cheese in these mountains for over 80 years."
+    },
+    "includes": ["Cheese making workshop", "Traditional lunch", "Wine tasting", "Recipe booklet", "Take-home cheese", "Alpine farm tour"],
+    "difficulty": "Beginner",
+    "languages": ["English", "German"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Wednesday", "Friday"],
+      "timeSlots": ["09:00", "13:00"]
+    },
+    "highlights": [
+      "Authentic Alpine chalet",
+      "Hands-on cheese making",
+      "Breathtaking mountain views",
+      "Traditional Swiss lunch",
+      "Small group experience"
+    ],
+    "requirements": {
+      "ageRestriction": "14+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Warm clothing", "Camera"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "48 hours",
+      "preparationTime": "3 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 5800,
+      "bookings": 320,
+      "wishlists": 178
+    },
+    "reviewsPreview": [
+      {
+        "user": "Thomas W.",
+        "rating": 5,
+        "comment": "Incredible experience! Hans is a true master and the scenery is breathtaking.",
+        "date": "2024-08-20"
+      },
+      {
+        "user": "Clara B.",
+        "rating": 5,
+        "comment": "The most authentic Swiss experience we had. The cheese was divine!",
+        "date": "2024-08-12"
+      }
+    ],
+    "createdAt": "2024-03-15T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["cheese making", "swiss alps", "cooking class", "traditional", "mountain experience", "farm tour"],
+    "similarExperiences": ["exp004", "exp006", "exp017"]
+  },
+  {
+    "id": "exp015",
+    "title": "Seoul K-Pop Dance Class & Korean Culture Experience",
+    "description": "Learn popular K-Pop dance moves from professional instructors in Seoul's Gangnam district. Experience Korean pop culture firsthand and get a glimpse into the world of K-Pop entertainment.",
+    "category": "Cultural Experiences",
+    "price": 45,
+    "currency": "USD",
+    "duration": "2 hours",
+    "maxGuests": 12,
+    "rating": 4.6,
+    "reviews": 187,
+    "images": [
+      "https://images.unsplash.com/photo-1562329267-a69da90e5c15?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1562329267-a69da90e5c15?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1562329267-a69da90e5c15?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Seoul",
+      "country": "South Korea",
+      "address": "Gangnam Station, Seoul 06178",
+      "coordinates": {
+        "lat": 37.4979,
+        "lng": 127.0276
+      }
+    },
+    "host": {
+      "id": "host015",
+      "name": "Ji-hoon",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2020-09-15T00:00:00.000Z",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "Korean"],
+      "bio": "Professional K-Pop dancer and choreographer with 8 years of experience in the entertainment industry. Passionate about sharing Korean pop culture."
+    },
+    "includes": ["Dance instruction", "Professional choreographer", "Dance studio rental", "Video recording", "K-Pop culture talk"],
+    "difficulty": "Beginner",
+    "languages": ["English", "Korean"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "timeSlots": ["11:00", "14:00", "17:00", "19:00"]
+    },
+    "highlights": [
+      "Professional K-Pop instruction",
+      "Latest dance trends",
+      "Video recording",
+      "Cultural insights",
+      "Fun group atmosphere"
+    ],
+    "requirements": {
+      "ageRestriction": "13+",
+      "physicalLevel": "Moderate",
+      "whatToBring": ["Comfortable clothes", "Water bottle", "Energy"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "6 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 9500,
+      "bookings": 680,
+      "wishlists": 412
+    },
+    "reviewsPreview": [
+      {
+        "user": "Jessica L.",
+        "rating": 5,
+        "comment": "So much fun! Ji-hoon is an amazing teacher and made everyone feel comfortable.",
+        "date": "2024-08-25"
+      },
+      {
+        "user": "Kevin T.",
+        "rating": 4,
+        "comment": "Great workout and super fun, even for beginners like me!",
+        "date": "2024-08-17"
+      }
+    ],
+    "createdAt": "2024-01-18T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["k-pop", "dance class", "seoul", "korean culture", "entertainment", "fun activity"],
+    "similarExperiences": ["exp002", "exp008", "exp022"]
+  },
+  {
+    "id": "exp016",
+    "title": "Prague Castle & Historical District Walking Tour",
+    "description": "Explore Prague's magnificent castle complex and historic districts with an expert guide. Discover centuries of history, from medieval times to the present, while admiring stunning architecture and panoramic views.",
+    "category": "Walking Tours",
+    "price": 35,
+    "currency": "EUR",
+    "duration": "3.5 hours",
+    "maxGuests": 15,
+    "rating": 4.7,
+    "reviews": 203,
+    "images": [
+      "https://images.unsplash.com/photo-1519677100203-a0e668c92439?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1519677100203-a0e668c92439?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1519677100203-a0e668c92439?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Prague",
+      "country": "Czech Republic",
+      "address": "Prague Castle, 119 08 Prague 1",
+      "coordinates": {
+        "lat": 50.0900,
+        "lng": 14.4006
+      }
+    },
+    "host": {
+      "id": "host016",
+      "name": "Petr",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-04-22T00:00:00.000Z",
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "Czech", "German"],
+      "bio": "Prague historian and certified tour guide with 10 years of experience. Specializing in medieval history and architecture of Prague Castle."
+    },
+    "includes": ["Expert guide", "Castle entrance fees", "Historical insights", "Route map", "Viewpoint stops"],
+    "difficulty": "Moderate",
+    "languages": ["English", "German"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["09:30", "13:30"]
+    },
+    "highlights": [
+      "Prague Castle complex",
+      "St. Vitus Cathedral",
+      "Golden Lane",
+      "Panoramic city views",
+      "Historical storytelling"
+    ],
+    "requirements": {
+      "ageRestriction": "8+",
+      "physicalLevel": "Moderate",
+      "whatToBring": ["Comfortable shoes", "Camera", "Water bottle"]
+    },
+    "cancellationPolicy": "flexible",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "4 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 8200,
+      "bookings": 540,
+      "wishlists": 256
+    },
+    "reviewsPreview": [
+      {
+        "user": "Anna K.",
+        "rating": 5,
+        "comment": "Petr's knowledge of Prague history is incredible! Saw details we would have missed.",
+        "date": "2024-08-23"
+      },
+      {
+        "user": "Robert M.",
+        "rating": 4,
+        "comment": "Comprehensive tour with great stories. The castle views are spectacular.",
+        "date": "2024-08-15"
+      }
+    ],
+    "createdAt": "2024-02-12T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["prague castle", "walking tour", "history", "architecture", "czech republic", "medieval"],
+    "similarExperiences": ["exp005", "exp022", "exp008"]
+  },
+  {
+    "id": "exp017",
+    "title": "Greek Island Sailing & Seafood Cooking Experience",
+    "description": "Sail the crystal-clear waters of the Greek islands before learning to cook traditional Greek seafood dishes with a local chef. Experience the perfect combination of sailing adventure and culinary discovery.",
+    "category": "Cooking Classes",
+    "price": 110,
+    "currency": "EUR",
+    "duration": "6 hours",
+    "maxGuests": 8,
+    "rating": 4.9,
+    "reviews": 134,
+    "images": [
+      "https://images.unsplash.com/photo-1536152470836-b943b246224c?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1536152470836-b943b246224c?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1536152470836-b943b246224c?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Mykonos",
+      "country": "Greece",
+      "address": "Old Port, Mykonos 846 00",
+      "coordinates": {
+        "lat": 37.4467,
+        "lng": 25.3289
+      }
+    },
+    "host": {
+      "id": "host017",
+      "name": "Nikos",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-07-30T00:00:00.000Z",
+      "responseRate": 95,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "Greek"],
+      "bio": "Professional sailor and chef with 12 years of experience. Born and raised in Mykonos, passionate about sharing the island's sailing and culinary traditions."
+    },
+    "includes": ["Sailing trip", "Swimming stops", "Cooking class", "Seafood lunch", "Wine pairing", "Recipe cards"],
+    "difficulty": "Easy",
+    "languages": ["English", "Greek"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "timeSlots": ["09:00"]
+    },
+    "highlights": [
+      "Sailing adventure",
+      "Swimming in crystal waters",
+      "Fresh seafood cooking",
+      "Greek island views",
+      "Small group experience"
+    ],
+    "requirements": {
+      "ageRestriction": "16+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Swimwear", "Towel", "Sunscreen", "Camera"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "48 hours",
+      "preparationTime": "3 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 10800,
+      "bookings": 380,
+      "wishlists": 467
+    },
+    "reviewsPreview": [
+      {
+        "user": "Maria S.",
+        "rating": 5,
+        "comment": "The perfect Greek experience! Sailing, swimming, and incredible food.",
+        "date": "2024-08-24"
+      },
+      {
+        "user": "David L.",
+        "rating": 5,
+        "comment": "Nikos is a fantastic host. The grilled octopus was the best I've ever had.",
+        "date": "2024-08-16"
+      }
+    ],
+    "createdAt": "2024-03-08T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["sailing", "greek cuisine", "cooking class", "mykonos", "seafood", "island adventure"],
+    "similarExperiences": ["exp001", "exp009", "exp011"]
+  },
+  {
+    "id": "exp018",
+    "title": "Vienna Classical Music Concert & History Tour",
+    "description": "Experience Vienna's rich musical heritage with a guided tour of historic concert halls followed by an intimate classical music performance. Discover the stories of Mozart, Beethoven, and Strauss in the city they called home.",
+    "category": "Cultural Experiences",
+    "price": 70,
+    "currency": "EUR",
+    "duration": "3 hours",
+    "maxGuests": 10,
+    "rating": 4.8,
+    "reviews": 156,
+    "images": [
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Vienna",
+      "country": "Austria",
+      "address": "Musikverein, Bösendorferstraße 12, 1010 Wien",
+      "coordinates": {
+        "lat": 48.2085,
+        "lng": 16.3721
+      }
+    },
+    "host": {
+      "id": "host018",
+      "name": "Klaus",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-11-18T00:00:00.000Z",
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "German", "French"],
+      "bio": "Classical music historian and former orchestra musician with 15 years of experience. Passionate about Vienna's musical legacy and sharing it with visitors."
+    },
+    "includes": ["Historic venue tour", "Classical concert", "Music history talk", "Program booklet", "Glass of champagne"],
+    "difficulty": "Easy",
+    "languages": ["English", "German"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Thursday", "Friday", "Saturday"],
+      "timeSlots": ["17:00", "19:30"]
+    },
+    "highlights": [
+      "Historic concert hall",
+      "Live classical performance",
+      "Music history insights",
+      "Intimate setting",
+      "Viennese cultural experience"
+    ],
+    "requirements": {
+      "ageRestriction": "12+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Smart casual attire"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "24 hours",
+      "preparationTime": "2 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 6900,
+      "bookings": 420,
+      "wishlists": 234
+    },
+    "reviewsPreview": [
+      {
+        "user": "Elizabeth W.",
+        "rating": 5,
+        "comment": "Magical evening! Klaus brought Vienna's musical history to life.",
+        "date": "2024-08-21"
+      },
+      {
+        "user": "George R.",
+        "rating": 5,
+        "comment": "The concert was breathtaking and the historical context made it even more special.",
+        "date": "2024-08-13"
+      }
+    ],
+    "createdAt": "2024-02-25T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["classical music", "vienna", "concert", "cultural experience", "music history", "performance"],
+    "similarExperiences": ["exp008", "exp013", "exp026"]
+  },
+  {
+    "id": "exp019",
+    "title": "Costa Rican Rainforest Wildlife & Coffee Plantation Tour",
+    "description": "Explore Costa Rica's lush rainforest in search of exotic wildlife before visiting a traditional coffee plantation. Experience the complete journey from coffee bean to cup in this immersive nature and culture adventure.",
+    "category": "Adventure Tours",
+    "price": 65,
+    "currency": "USD",
+    "duration": "5 hours",
+    "maxGuests": 8,
+    "rating": 4.7,
+    "reviews": 142,
+    "images": [
+      "https://images.unsplash.com/photo-1464454709131-ffd692591ee5?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1464454709131-ffd692591ee5?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1464454709131-ffd692591ee5?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "La Fortuna",
+      "country": "Costa Rica",
+      "address": "Arenal Volcano National Park, La Fortuna",
+      "coordinates": {
+        "lat": 10.4626,
+        "lng": -84.7035
+      }
+    },
+    "host": {
+      "id": "host019",
+      "name": "Carlos",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-04-15T00:00:00.000Z",
+      "responseRate": 94,
+      "responseTime": "within 4 hours",
+      "languages": ["English", "Spanish"],
+      "bio": "Costa Rican naturalist guide with 10 years of experience. Certified wildlife expert and coffee enthusiast passionate about sustainable tourism."
+    },
+    "includes": ["Rainforest hike", "Wildlife spotting", "Coffee plantation tour", "Coffee tasting", "Traditional lunch", "Transportation"],
+    "difficulty": "Moderate",
+    "languages": ["English", "Spanish"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "timeSlots": ["07:00", "12:00"]
+    },
+    "highlights": [
+      "Rainforest wildlife",
+      "Coffee production process",
+      "Fresh coffee tasting",
+      "Sustainable farming",
+      "Local culture immersion"
+    ],
+    "requirements": {
+      "ageRestriction": "8+",
+      "physicalLevel": "Moderate",
+      "whatToBring": ["Hiking shoes", "Rain jacket", "Camera", "Binoculars"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "12 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 8800,
+      "bookings": 510,
+      "wishlists": 289
+    },
+    "reviewsPreview": [
+      {
+        "user": "Rachel M.",
+        "rating": 5,
+        "comment": "Saw sloths, monkeys, and toucans! The coffee tasting was incredible.",
+        "date": "2024-08-22"
+      },
+      {
+        "user": "Michael P.",
+        "rating": 4,
+        "comment": "Great combination of nature and culture. Carlos is very knowledgeable.",
+        "date": "2024-08-14"
+      }
+    ],
+    "createdAt": "2024-03-12T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["rainforest", "coffee", "wildlife", "costa rica", "nature tour", "sustainable"],
+    "similarExperiences": ["exp003", "exp010", "exp021"]
+  },
+  {
+    "id": "exp020",
+    "title": "Budapest Thermal Baths & Spa Culture Experience",
+    "description": "Immerse yourself in Budapest's famous thermal bath culture with a guided tour of historic spas. Learn about the healing properties of thermal waters while relaxing in stunning architectural settings.",
+    "category": "Wellness",
+    "price": 50,
+    "currency": "EUR",
+    "duration": "3 hours",
+    "maxGuests": 6,
+    "rating": 4.6,
+    "reviews": 167,
+    "images": [
+      "https://images.unsplash.com/photo-1540202403-a2c2908e9c5e?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1540202403-a2c2908e9c5e?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1540202403-a2c2908e9c5e?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Budapest",
+      "country": "Hungary",
+      "address": "Széchenyi Thermal Bath, Budapest 1146",
+      "coordinates": {
+        "lat": 47.5189,
+        "lng": 19.0818
+      }
+    },
+    "host": {
+      "id": "host020",
+      "name": "Eva",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2020-03-10T00:00:00.000Z",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "Hungarian", "German"],
+      "bio": "Budapest wellness expert and thermal bath enthusiast with 5 years of experience. Certified spa therapist passionate about Hungarian bath culture."
+    },
+    "includes": ["Thermal bath entry", "Guided tour", "Wellness explanation", "Towels", "Locker rental", "Herbal tea"],
+    "difficulty": "Easy",
+    "languages": ["English", "German"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["09:00", "14:00", "18:00"]
+    },
+    "highlights": [
+      "Historic thermal baths",
+      "Healing mineral waters",
+      "Stunning architecture",
+      "Relaxation experience",
+      "Cultural insights"
+    ],
+    "requirements": {
+      "ageRestriction": "16+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Swimwear", "Flip flops", "Water bottle"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "6 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 7400,
+      "bookings": 450,
+      "wishlists": 267
+    },
+    "reviewsPreview": [
+      {
+        "user": "Sarah K.",
+        "rating": 5,
+        "comment": "Absolutely rejuvenating! Eva's knowledge of the baths made it special.",
+        "date": "2024-08-23"
+      },
+      {
+        "user": "Peter D.",
+        "rating": 4,
+        "comment": "Beautiful baths and relaxing experience. Great way to experience Budapest.",
+        "date": "2024-08-15"
+      }
+    ],
+    "createdAt": "2024-02-08T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["thermal baths", "spa", "wellness", "budapest", "relaxation", "hungarian culture"],
+    "similarExperiences": ["exp013", "exp026", "exp008"]
+  },
+  {
+    "id": "exp021",
+    "title": "Peruvian Andes Textile Weaving & Cultural Immersion",
+    "description": "Journey into the Peruvian Andes to learn traditional textile weaving techniques from Quechua communities. Experience authentic Andean culture while creating your own woven masterpiece using ancient methods.",
+    "category": "Cultural Experiences",
+    "price": 55,
+    "currency": "USD",
+    "duration": "4 hours",
+    "maxGuests": 6,
+    "rating": 4.8,
+    "reviews": 118,
+    "images": [
+      "https://images.unsplash.com/photo-1580651315530-69c8e7c2b900?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1580651315530-69c8e7c2b900?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1580651315530-69c8e7c2b900?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Cusco",
+      "country": "Peru",
+      "address": "Sacred Valley, Cusco 08000",
+      "coordinates": {
+        "lat": -13.5171,
+        "lng": -71.9785
+      }
+    },
+    "host": {
+      "id": "host021",
+      "name": "Rosa",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-08-22T00:00:00.000Z",
+      "responseRate": 93,
+      "responseTime": "within 4 hours",
+      "languages": ["English", "Spanish", "Quechua"],
+      "bio": "Quechua weaver and cultural ambassador from the Sacred Valley. Learned weaving from her grandmother and dedicated to preserving traditional techniques."
+    },
+    "includes": ["Weaving workshop", "All materials", "Traditional lunch", "Cultural explanation", "Take-home textile", "Natural dye demonstration"],
+    "difficulty": "Beginner",
+    "languages": ["English", "Spanish"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "timeSlots": ["09:00", "14:00"]
+    },
+    "highlights": [
+      "Traditional Quechua techniques",
+      "Natural dye preparation",
+      "Cultural immersion",
+      "Hands-on weaving",
+      "Andean community visit"
+    ],
+    "requirements": {
+      "ageRestriction": "10+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable clothes", "Camera"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "24 hours",
+      "preparationTime": "2 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 6200,
+      "bookings": 380,
+      "wishlists": 201
+    },
+    "reviewsPreview": [
+      {
+        "user": "Lisa M.",
+        "rating": 5,
+        "comment": "Life-changing experience! Rosa's family welcomed us like their own.",
+        "date": "2024-08-21"
+      },
+      {
+        "user": "John T.",
+        "rating": 5,
+        "comment": "Incredible cultural immersion. The weaving is harder than it looks but so rewarding.",
+        "date": "2024-08-13"
+      }
+    ],
+    "createdAt": "2024-03-18T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["textile weaving", "peruvian culture", "andean", "crafts", "cultural immersion", "traditional"],
+    "similarExperiences": ["exp012", "exp024", "exp011"]
+  },
+  {
+    "id": "exp022",
+    "title": "Dubai Desert Safari & Bedouin Culture Experience",
+    "description": "Experience the magic of the Arabian desert with a thrilling safari adventure. Ride camels across golden dunes, enjoy traditional Bedouin hospitality, and witness a spectacular desert sunset.",
+    "category": "Adventure Tours",
+    "price": 75,
+    "currency": "USD",
+    "duration": "6 hours",
+    "maxGuests": 12,
+    "rating": 4.7,
+    "reviews": 234,
+    "images": [
+      "https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Dubai",
+      "country": "UAE",
+      "address": "Dubai Desert Conservation Reserve",
+      "coordinates": {
+        "lat": 24.8742,
+        "lng": 55.2547
+      }
+    },
+    "host": {
+      "id": "host022",
+      "name": "Khalid",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2018-12-05T00:00:00.000Z",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Arabic"],
+      "bio": "Bedouin guide with deep knowledge of desert traditions and wildlife. Born in the desert and passionate about sharing authentic Emirati culture."
+    },
+    "includes": ["Desert safari", "Camel riding", "Traditional dinner", "Belly dance show", "Falconry display", "Henna painting"],
+    "difficulty": "Easy",
+    "languages": ["English", "Arabic"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["15:00"]
+    },
+    "highlights": [
+      "Dune bashing adventure",
+      "Camel riding experience",
+      "Traditional Bedouin camp",
+      "Desert sunset views",
+      "Cultural performances"
+    ],
+    "requirements": {
+      "ageRestriction": "5+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable clothes", "Camera", "Sunglasses"]
+    },
+    "cancellationPolicy": "moderate",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "12 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 15600,
+      "bookings": 890,
+      "wishlists": 523
+    },
+    "reviewsPreview": [
+      {
+        "user": "Ahmed R.",
+        "rating": 5,
+        "comment": "Unforgettable experience! The desert sunset was magical and the food delicious.",
+        "date": "2024-08-25"
+      },
+      {
+        "user": "Sophia L.",
+        "rating": 4,
+        "comment": "Great family adventure. The camel ride and cultural shows were highlights.",
+        "date": "2024-08-17"
+      }
+    ],
+    "createdAt": "2024-01-22T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["desert safari", "dubai", "camel riding", "bedouin culture", "adventure", "sunset"],
+    "similarExperiences": ["exp003", "exp019", "exp010"]
+  },
+  {
+    "id": "exp023",
+    "title": "Sydney Harbour Bridge Climb & Photography Tour",
+    "description": "Scale the iconic Sydney Harbour Bridge for breathtaking 360-degree views of the city skyline and Opera House. Capture stunning photographs from one of Australia's most famous landmarks with a professional photographer guide.",
+    "category": "Adventure Tours",
+    "price": 180,
+    "currency": "AUD",
+    "duration": "3.5 hours",
+    "maxGuests": 8,
+    "rating": 4.9,
+    "reviews": 189,
+    "images": [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "address": "Sydney Harbour Bridge, Sydney NSW 2000",
+      "coordinates": {
+        "lat": -33.8523,
+        "lng": 151.2108
+      }
+    },
+    "host": {
+      "id": "host023",
+      "name": "Liam",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2019-02-28T00:00:00.000Z",
+      "responseRate": 96,
+      "responseTime": "within 2 hours",
+      "languages": ["English"],
+      "bio": "Professional photographer and certified bridge climb instructor with 6 years of experience. Passionate about capturing Sydney's beauty from unique perspectives."
+    },
+    "includes": ["Bridge climb", "Safety equipment", "Photography guidance", "Professional photos", "Certificate of achievement", "Bridge facts"],
+    "difficulty": "Moderate",
+    "languages": ["English"],
+    "schedule": {
+      "daysAvailable": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "timeSlots": ["09:00", "12:00", "15:00", "18:00"]
+    },
+    "highlights": [
+      "360-degree harbor views",
+      "Professional photography",
+      "Sunrise/sunset options",
+      "Small group experience",
+      "Iconic landmark climb"
+    ],
+    "requirements": {
+      "ageRestriction": "10+",
+      "physicalLevel": "Moderate",
+      "whatToBring": ["Comfortable clothing", "Closed-toe shoes", "Camera"]
+    },
+    "cancellationPolicy": "strict",
+    "bookingOptions": {
+      "instantBook": false,
+      "advanceNotice": "48 hours",
+      "preparationTime": "3 days"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": true
+    },
+    "accessibility": {
+      "wheelchairAccessible": false,
+      "serviceAnimalsAllowed": false
+    },
+    "statistics": {
+      "views": 12800,
+      "bookings": 560,
+      "wishlists": 678
+    },
+    "reviewsPreview": [
+      {
+        "user": "Emma W.",
+        "rating": 5,
+        "comment": "Absolutely worth every dollar! The views are incredible and Liam's photos are amazing.",
+        "date": "2024-08-24"
+      },
+      {
+        "user": "Daniel K.",
+        "rating": 5,
+        "comment": "Bucket list experience! The sunset climb was magical.",
+        "date": "2024-08-16"
+      }
+    ],
+    "createdAt": "2024-02-14T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["bridge climb", "sydney", "photography", "adventure", "harbour views", "landmark"],
+    "similarExperiences": ["exp005", "exp010", "exp016"]
+  },
+  {
+    "id": "exp024",
+    "title": "Mexico City Street Art & Muralism Walking Tour",
+    "description": "Discover Mexico City's vibrant street art scene and learn about the rich tradition of Mexican muralism. Explore colorful neighborhoods filled with political statements, cultural expressions, and artistic masterpieces.",
+    "category": "Walking Tours",
+    "price": 30,
+    "currency": "USD",
+    "duration": "3 hours",
+    "maxGuests": 10,
+    "rating": 4.7,
+    "reviews": 145,
+    "images": [
+      "https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-4.0.3&w=800",
+      "https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-4.0.3&w=400",
+      "https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-4.0.3&w=200"
+    ],
+    "location": {
+      "city": "Mexico City",
+      "country": "Mexico",
+      "address": "Roma Norte, Mexico City 06700",
+      "coordinates": {
+        "lat": 19.4194,
+        "lng": -99.1616
+      }
+    },
+    "host": {
+      "id": "host024",
+      "name": "Carmen",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&w=200",
+      "isVerified": true,
+      "isSuperhost": true,
+      "joinedDate": "2020-05-20T00:00:00.000Z",
+      "responseRate": 95,
+      "responseTime": "within 2 hours",
+      "languages": ["English", "Spanish"],
+      "bio": "Local artist and street art expert with deep knowledge of Mexico City's urban art scene. Passionate about the social and political messages in street art."
+    },
+    "includes": ["Expert guide", "Artistic insights", "Neighborhood exploration", "Photo opportunities", "Local artist stories"],
+    "difficulty": "Easy",
+    "languages": ["English", "Spanish"],
+    "schedule": {
+      "daysAvailable": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "timeSlots": ["10:00", "15:00"]
+    },
+    "highlights": [
+      "Vibrant street art",
+      "Political murals",
+      "Local artist stories",
+      "Colorful neighborhoods",
+      "Cultural context"
+    ],
+    "requirements": {
+      "ageRestriction": "12+",
+      "physicalLevel": "Light",
+      "whatToBring": ["Comfortable shoes", "Camera", "Water bottle"]
+    },
+    "cancellationPolicy": "flexible",
+    "bookingOptions": {
+      "instantBook": true,
+      "advanceNotice": "4 hours",
+      "preparationTime": "1 day"
+    },
+    "healthSafety": {
+      "covidPrecautions": true,
+      "sanitization": "Enhanced cleaning",
+      "socialDistancing": true,
+      "masksRequired": false
+    },
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "serviceAnimalsAllowed": true
+    },
+    "statistics": {
+      "views": 5800,
+      "bookings": 380,
+      "wishlists": 189
+    },
+    "reviewsPreview": [
+      {
+        "user": "Isabella M.",
+        "rating": 5,
+        "comment": "Carmen's knowledge of the art and artists made this tour exceptional.",
+        "date": "2024-08-22"
+      },
+      {
+        "user": "Miguel A.",
+        "rating": 4,
+        "comment": "Fascinating look at Mexico City through its street art. Great perspectives.",
+        "date": "2024-08-14"
+      }
+    ],
+    "createdAt": "2024-03-20T10:16:48.553Z",
+    "updatedAt": "2024-09-28T10:16:48.553Z",
+    "tags": ["street art", "muralism", "walking tour", "mexico city", "urban art", "cultural tour"],
+    "similarExperiences": ["exp005", "exp016", "exp021"]
+  }
+]
